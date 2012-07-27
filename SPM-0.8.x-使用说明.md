@@ -1,9 +1,9 @@
 #Spm 0.8.x使用文档
-目前spm为了更好的对 [https://github.com/seajs/seajs/issues/242](CMD) 规范下的模块更好的打包，目前在持续改进中。目前我们在arale项目中已经开始使用，后续我们会根据在使用过程中遇到的问题会不断的改进和调整。下面是目前做的一些改动
+目前spm为了更好的对 [CMD](https://github.com/seajs/seajs/issues/242) 规范下的模块更好的打包，目前在持续改进中。目前我们在arale项目中已经开始使用，后续我们会根据在使用过程中遇到的问题会不断的改进和调整。下面是目前做的一些改动
 
 ## 主要功能点
 
-1. ```spm build``` 根据配置文件[https://github.com/seajs/spm/wiki/package.json](package.json)对项目打包。具体的过程可以看考 #151
+1. ```spm build``` 根据配置文件[package.json](https://github.com/seajs/spm/wiki/package.json)对项目打包。具体的过程可以看考 #151
 
 2. ```spm server``` 启动源服务. 我们目前在项目打包阶段会对依赖的模块进行分析，目前通过这个服务，我们可以把打包的模块存储在此也可以从它里面读取需要的模块.
 
@@ -129,7 +129,6 @@ define("alipay/xbox/0.9.2/xbox-debug", [
 
 ### 常见错误
 大家自己看下配置文件的规则。应该可以避免常见错误。
-
 
 
 
