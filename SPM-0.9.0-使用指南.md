@@ -7,16 +7,18 @@
 首先需要安装, node 和 npm: http://nodejs.org/#download
 
 然后有两种安装方式:
-```1.通过npm```
 
-    $ npm install spm -g
+###通过npm###
 
-```2. 通过源代码```
+```
+$ npm install spm -g
+```
+
+###通过源代码###
 
 ```
 git clone https://github.com/seajs/spm.git
 ```
-
 ```
 npm install spm/ -g
 ```
