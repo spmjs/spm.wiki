@@ -164,3 +164,17 @@ SPM 相关命令
     $ cp jquery/transport.js xxx/
     $ vi xxx/transport.js  # modify it
     $ spm transport xxx/transport.js
+
+### spm server [options] 
+
+在当前目录启用源服务， 端口为 8000
+    
+    $ spm server -p 8000
+
+这样使用者可以在内网部署此服务，可以把模块部署到此服务，其他用户也可以从这个服务获取里面的模块.
+
+如果一个服务想对多个系统(也就是模块配置有不同的root)提供服务的话
+
+    $ spm server -p 8001 --mapping
+
+
