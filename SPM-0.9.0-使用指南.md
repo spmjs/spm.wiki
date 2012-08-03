@@ -43,7 +43,7 @@ examples/
 ```
 其中**dist**目录是我们打包好的模块. 也就是最终上线使用的模块.
 
-### 配置文件(widget)
+### 配置文件(example)
 ```
 {
     "name": "example",
