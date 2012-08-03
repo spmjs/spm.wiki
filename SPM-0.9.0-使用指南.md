@@ -122,10 +122,8 @@ SPM 相关命令
 打包模块，并上传源服务，而且根据用户配置的远程服务器信息，可以把dist下面的内容**scp**到远程服务器.
 具体的配置信息参看:
 
-#173
-
-#181
-[https://github.com/seajs/spm/issues/181]
+(spm deploy )[https://github.com/seajs/spm/issues/173]
+(spm deploy 简化)[https://github.com/seajs/spm/issues/181]
 
 其中参数和upload的一致.
 
@@ -165,4 +163,3 @@ SPM 相关命令
     $ cp jquery/transport.js xxx/
     $ vi xxx/transport.js  # modify it
     $ spm transport xxx/transport.js
-
