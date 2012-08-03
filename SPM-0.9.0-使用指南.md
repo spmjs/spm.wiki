@@ -86,7 +86,7 @@ examples/
 
 [配置文件详情](https://github.com/seajs/spm/wiki/package.json) 
 
-对于具体的例子，可以参考我们已经开发出去的模块:
+对于具体的例子，可以参考我们已经开放出去的模块:
 
 [aralejs](https://github.com/aralejs)
 
