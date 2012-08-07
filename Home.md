@@ -4,7 +4,9 @@
 
 ## CMD
 
-CMD (Common Module Definition) 通用模块规范：
+对 [CMD](https://github.com/seajs/seajs/issues/242) (Common Module Definition) 通用模块规范的补充。
+
+CMD 定义了如何写一个模块，下面定义了如何组织一个模块：
 
 - [[目录结构]]
 - [[package.json]]
