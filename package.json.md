@@ -34,10 +34,7 @@ package.json 提供模块的信息以及 spm 的打包策略。
         "a-aio.js": "*",  // 相当于把所有依赖模块打包成一个文件
         "d.js": ["d.js"]
     },
-    "sources": [
-        "private-repo.alipay.com",
-        "arale-repo.alipay.com"
-    ]
+    "sources": ["http://modules.seajs.org"]
 }
 ```
 
@@ -50,7 +47,7 @@ package.json 提供模块的信息以及 spm 的打包策略。
 ## 推荐项：
 
 - license: 请务必注明，以方便他人确认是否可用
-- dependencies: 你依赖的模块有哪些
+- dependencies: 你依赖的模块有哪些, 这个在打包过程中会进行依赖替换，和seajs.config中的alias比较相像.
 - description: 描述你的模块
 - author: 作者信息
 - repository: 项目地址
@@ -82,6 +79,6 @@ package.json 提供模块的信息以及 spm 的打包策略。
 
 ## 选填项
 
-- root: 如果不填，默认为 "#"，第三方开发者不填 root
+- root: 如果不填，默认为 ""，第三方开发者不填 root
 - output: 如果不填，默认无合并，将 src 里的文件 build 到 dist
-- sources: 源，你的依赖模块从哪里查找，第三方开发者不要填写
+- sources: 源，你的依赖模块从哪里查找，可以配置多个源，默认指向 http://modules.seajs.org, 用户可以搭建自己的源服务.
