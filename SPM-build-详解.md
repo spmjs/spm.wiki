@@ -23,7 +23,7 @@ ninja/
         d.js
 ```
 
-package.json 信息：
+package.json 信息： [[package.json]]
 
 ```
 {
