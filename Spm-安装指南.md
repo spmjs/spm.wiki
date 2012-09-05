@@ -19,3 +19,9 @@ $ git clone https://github.com/seajs/spm.git
 $ cd spm
 $ sudo npm install -g
 ```
+然后执行
+```
+spm -v 
+```
+输出正确的版本，就表明安装没有问题了.
+
