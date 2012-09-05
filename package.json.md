@@ -3,6 +3,7 @@ package.json 提供模块的信息以及 spm 的打包策略。
 ```
 {
     "name": "ninja",
+    "parent": "../package.json",
     "version": "1.0.0",
     "root": "#",
     "description": "description of ninja",
