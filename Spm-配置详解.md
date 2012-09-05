@@ -37,7 +37,7 @@ SPM 在操作过程中会涉及到下面几类配置文件
 ### 源配置
 我们还可以对使用同一源的模块设置相关配置，一般放置类似下面的位置
  `http://arale.alipay.im:8000/alipay/config.json`
-
+```
 {
  "root": "alipay",
  "servers": {
@@ -53,3 +53,4 @@ SPM 在操作过程中会涉及到下面几类配置文件
     "path": "/home/dev/static/dev/static/"
    }
 }
+```
