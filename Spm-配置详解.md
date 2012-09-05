@@ -54,6 +54,7 @@ SPM 在操作过程中会涉及到下面几类配置文件, 然后会根据用�
 一般放置类似下面的位置.
  `http://arale.alipay.im:8000/alipay/config.json`
 > 属性规则和上面的package.json一致.
+
 ```
 {
  "root": "alipay",
