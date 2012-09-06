@@ -1,5 +1,6 @@
 如果存在下面目录结构
 ```
+// 目录结构
 app/
   deploy/
   public/
@@ -71,6 +72,7 @@ spm build --src=public -v --output.main=. -v --global-config=public/config/seajs
 
 打包后的结果如下
 ```
+// 目录结构
 app/
   dist/
     main-debug.js
@@ -79,6 +81,8 @@ app/
     public/
       main.js
       main-debug.js
+
+
 // main-debug.js
 define("public/core/js/config-debug", [], {
   name: 'config',
