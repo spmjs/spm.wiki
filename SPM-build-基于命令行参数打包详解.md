@@ -1,6 +1,7 @@
 如果存在下面目录结构
 ```
 app/
+  deploy/
   public/
     contact
       model
@@ -65,16 +66,19 @@ seajs.config({
 那么我们目前可以基于下面命令进行打包合并.
 首先进入到app目录，然后执行下面命令:
 ```
-spm build --src=public -v --output.main=. -v --global-config=public/config/seajs.config
+spm build --src=public -v --output.main=. -v --global-config=public/config/seajs.config --srouce=deploy
 ```
 
 打包后的结果如下
 ```
 app/
   dist/
-  main-debug.js
-  main.js
-
+    main-debug.js
+    main.js
+  deploy/
+    public/
+      main.js
+      main-debug.js
 // main-debug.js
 define("public/core/js/config-debug", [], {
   name: 'config',
@@ -126,8 +130,9 @@ define("public/main-debug", ["./core/js/config-debug", "./core/js/utils-debug", 
 
 4. dist 打包后输出的位置. 默认执行目录下面的dist目录，用户可以通过`--dist=dist`进行指定. 需要注意的是打包后的文件是直接被存放到根目录中的，这样的文件是不能直接被seajs进行使用的，如果要使用seajs进行加载还需要把模块部署到和id进行对应的目录中去.
 
-5. --global-config 配置加载，可以加载一些配置被项目使用，具体的配置内容可以参看其他文档，不过为了方便用户我们也可以加载seajs.config内容，其中主要是会把alias和dependencies进行了映射.
+5. global-config 配置加载，可以加载一些配置被项目使用，具体的配置内容可以参看其他文档，不过为了方便用户我们也可以加载seajs.config内容，其中主要是会把alias和dependencies进行了映射.
 
+6. source 源配置，在这个里面主要是用来生成模块的标准目录。
 
 
 
