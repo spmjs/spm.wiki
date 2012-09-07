@@ -4,17 +4,32 @@
 
 ```
 ...
-"output": {
-    "*": {
-        "excludes": ["#jquery/1.7.2/jquery", "n1.js"]
+{
+    "name": "outputTest",
+    "root": "",
+    "version": "0.0.1",
+    "dependencies": {
+      "widget": "1.0.0",
+      "jquery": "1.7.2",
+      "$": "jquery/1.7.2/jquery"
     },
-    "name1.js": ".",
-    "name2.js": ["n1.js", "n2.js"],
-    "name3.js": {
-         "includes": "*",
-         "excludes": ["n1.js", "n2.js"]
-    },
-    "sites": "sites/*.js",
+    "output": {
+      "localMerge.js": ".",
+      "allMerge.js": "*",
+      "arrayMerge.js": ["arrayMerge.js", "a.js", "b.js", "c.js"],
+      "excludeMergeA.js": {
+        "includes": ".",
+        "excludes": ["a.js"]
+      },
+      "excludeMergeB.js": {
+        "includes": "*",
+        "excludes": ["#widget/1.0.0/widget"]
+      },
+      "*": {
+        "excludes": ["#jquery/1.7.2/jquery", "plugins/p2.js"]
+      },
+      "sites1": "sites/**/*.js"
+    }
 }
 ...
 ```
