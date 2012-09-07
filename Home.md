@@ -7,6 +7,7 @@
 - [[SPM build 详解]]
 - [[SPM 源详解]]
 - [[SPM 使用指南]]
+- [[SPM 配置详解之output篇]]
 
 ## CMD
 
