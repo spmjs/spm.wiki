@@ -13,14 +13,14 @@
       "$": "jquery/1.7.2/jquery"
     },
     "output": {
-      "localMerge.js": ".",
-      "allMerge.js": "*",
-      "new_arrayMerge.js": ["arrayMerge.js", "a.js", "b.js", "c.js"],
-      "excludeMergeA.js": {
+      "local-merge.js": ".",
+      "all-merge.js": "*",
+      "newarray-merge.js": ["array-merge.js", "a.js", "b.js", "c.js"],
+      "exclude-merge-a.js": {
         "includes": ".",
         "excludes": ["a.js"]
       },
-      "excludeMergeB.js": {
+      "exclude-merge-b.js": {
         "includes": "*",
         "excludes": ["#widget/1.0.0/widget"]
       },
@@ -38,20 +38,20 @@
 
 #### 数组依赖合并
 ```
- "new_arrayMerge.js": ["arrayMerge.js", "a.js", "b.js", "c.js"]
+ "newarray-merge.js": ["array-merge.js", "a.js", "b.js", "c.js"]
 ```
-含义: 在dist目录输出new_arrayMerge.js, 文件内容是后面列出的内容
+含义: 在dist目录输出newarray-merge.js, 文件内容是后面列出的内容
 
 #### 模块内合并依赖
 ```
-"localMerge.js": "."
+"local-merge.js": "."
 ```
 
-含义: 在dist目录输出localMerge.js，其中localMerge.js必须存在与src中，文件的内容就是自己本身还和它在模块内的依赖.
+含义: 在dist目录输出local-merge.js，其中local-merge.js必须存在与src中，文件的内容就是自己本身还和它在模块内的依赖.
 
 ####  全依赖合并
 ```
-"allMerge.js": "*"
+"all-merge.js": "*"
 ```
 含义: 和**.**类似，不过不光合并模块内的文件，还会合并依赖的全局模块.
 
@@ -60,7 +60,7 @@
 
 #### 模块内合并
 ```
-"excludeMergeA.js": {
+"exclude-merge-a.js": {
     "includes": ".",
     "excludes": ["a.js"]
 }
@@ -69,7 +69,7 @@
 
 #### 全依赖合并
 ```
-"excludeMergeB.js": {
+"exclude-merge-b.js": {
     "includes": "*",
     "excludes": ["#widget/1.0.0/widget"]
 }
