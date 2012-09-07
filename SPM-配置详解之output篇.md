@@ -83,4 +83,5 @@
 ```
 
 关于资源文件输出，和模块排除，我们支持glob的语法形式，所以相关语法可以参看.
+
 https://github.com/isaacs/node-glob
