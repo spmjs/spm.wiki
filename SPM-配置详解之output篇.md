@@ -3,7 +3,6 @@
 下面是一个基本含盖所有情况的配置:
 
 ```
-...
 {
     "name": "outputTest",
     "root": "",
@@ -16,7 +15,7 @@
     "output": {
       "localMerge.js": ".",
       "allMerge.js": "*",
-      "arrayMerge.js": ["arrayMerge.js", "a.js", "b.js", "c.js"],
+      "new_arrayMerge.js": ["arrayMerge.js", "a.js", "b.js", "c.js"],
       "excludeMergeA.js": {
         "includes": ".",
         "excludes": ["a.js"]
@@ -28,8 +27,19 @@
       "*": {
         "excludes": ["#jquery/1.7.2/jquery", "plugins/p2.js"]
       },
-      "sites1": "sites/**/*.js"
+      "sites": "sites/**/*.js"
     }
 }
-...
+
 ```
+下面就详细说明下具体的输出规则:
+
+####  "new_arrayMerge.js": ["arrayMerge.js", "a.js", "b.js", "c.js"]
+含义: 在dist目录输出new_arrayMerge.js, 文件内容是后面列出的内容
+
+####  "localMerge.js": "."
+含义: 在dist目录输出localMerge.js，其中localMerge.js必须存在与src中，文件的内容就是自己本身还和它在模块内的依赖.
+
+####  "allMerge.js": "*"
+含义: 和**.**类似，不过不光合并模块内的文件，还会合并依赖的全局模块.
+
