@@ -5,6 +5,7 @@
 - [[SPM 命令详解]]
 - [[SPM 插件详解]]
 - [[SPM build 详解]]
+- [[SPM build 基于命令行参数打包详解]]
 - [[SPM 源详解]]
 - [[SPM 使用指南]]
 - [[SPM 配置详解之output篇]]
