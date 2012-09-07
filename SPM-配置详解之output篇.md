@@ -33,13 +33,54 @@
 
 ```
 下面就详细说明下具体的输出规则:
+### 基本合并
+基于简单规则的合并
 
-####  "new_arrayMerge.js": ["arrayMerge.js", "a.js", "b.js", "c.js"]
+#### 数组依赖合并
+```
+ "new_arrayMerge.js": ["arrayMerge.js", "a.js", "b.js", "c.js"]
+```
 含义: 在dist目录输出new_arrayMerge.js, 文件内容是后面列出的内容
 
-####  "localMerge.js": "."
+#### 模块内合并依赖
+```
+"localMerge.js": "."
+```
+
 含义: 在dist目录输出localMerge.js，其中localMerge.js必须存在与src中，文件的内容就是自己本身还和它在模块内的依赖.
 
-####  "allMerge.js": "*"
+####  全依赖合并
+```
+"allMerge.js": "*"
+```
 含义: 和**.**类似，不过不光合并模块内的文件，还会合并依赖的全局模块.
 
+### 复合合并规则
+这个和上面的简单规则类似，主要是增加了排除选项.
+
+#### 模块内合并
+```
+"excludeMergeA.js": {
+    "includes": ".",
+    "excludes": ["a.js"]
+}
+```
+含义: 和模块内合并规则基本一样，不过在合并的内容中排除了**a.js**这个内部模块。
+
+#### 全依赖合并
+```
+"excludeMergeB.js": {
+    "includes": "*",
+    "excludes": ["#widget/1.0.0/widget"]
+}
+```
+含义: 和全依赖一样，不过排除了widget这个模块.
+
+### 资源文件输出
+我们也支持资源文件的输出
+```
+"sites": "sites/**/*.js"
+```
+
+关于资源文件输出，和模块排除，我们支持glob的语法形式，所以相关语法可以参看.
+https://github.com/isaacs/node-glob
