@@ -113,11 +113,11 @@ public/
     1.7.2/
       jquery.js
   app/
-    1.0.0/
+    0.0.1/
       app.js
       app-debug.js
   xbox
-    1.0.0/
+    0.0.1/
       xbox.js
       xbox-debug.js
 ```
@@ -157,7 +157,7 @@ public/
 ### seajs, jquery
 这两部分可以通过在public目录执行下面命令:
 ```
-spm isntall seajs
+spm install seajs
 spm install jquery
 ```
 spm 会从默认源中去下载最新的seajs和jquery代码到本地目录。
