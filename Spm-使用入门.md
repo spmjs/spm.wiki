@@ -133,13 +133,12 @@ public/
        <script type="text/javascript" charset="utf-8">
            seajs.config({
                alias: {
-                   "app": "app/0.0.1/app",
                    "$": "jquery/1.7.2/jquery"
                } 
            });
        </script>
        <script type="text/javascript" charset="utf-8">
-           seajs.use(['$', 'app'], function($, app) {
+           seajs.use(['$', 'app/0.0.1/app'], function($, app) {
                 $('#test').on('click', function() {
                     app.show();     
                 });
