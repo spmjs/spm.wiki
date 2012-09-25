@@ -27,7 +27,9 @@
       "*": {
         "excludes": ["#jquery/1.7.2/jquery", "plugins/p2.js"]
       },
-      "sites": "sites/**/*.js"
+      "sites": "sites/**/*.js",
+      "*.js": "default",
+      "**/*.js": "default"
     }
 }
 
@@ -81,6 +83,25 @@
 ```
 "sites": "sites/**/*.js"
 ```
+
+### 批量文件的模块输出
+有些情况下我们要输出的模块比较多，可以通过在key上面使用通配符处理。
+比如我们的源文件目录**src** 下面有4个模块,a.js, b.js, c.js, d.js. 原来需要这样配置:
+```
+"output": {
+  "a.js": "default", // ==> ["a.js"]
+  "b.js": "default", // ==> ["b.js"]
+  "c.js": "default", // ==> ["c.js"]
+  "d.js": "default"  // ==> ["d.js"]
+}
+```
+这样的话比较繁琐，所以我们可以通过下面一种简化的方式:
+```
+"output": {
+  "*.js": "default"
+}
+```
+这样的配置则会自动转换成上面的形式的.
 
 关于资源文件输出，和模块排除，我们支持glob的语法形式，所以相关语法可以参看.
 
