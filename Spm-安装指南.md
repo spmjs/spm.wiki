@@ -10,7 +10,7 @@
 $ sudo npm install spm -g
 ```
 
-### 放放风
+### 克隆
 
 ```
 $ git clone https://github.com/seajs/spm.git
