@@ -52,6 +52,7 @@ ninja/
     package.json
     src/
         a.js
+        a-aio.js
         b.js
         c.js
         d.js
@@ -72,7 +73,15 @@ define(function(require, exports, module) {
     var b = require('./b')
     var c = require('./c')
     ...
-})
+});
+
+// a-aio.js
+define(function(require, exports, module) {
+    var b = require('./b')
+    var c = require('./c')
+    ...
+});
+
 // b.js
 define(function(require, exports, module) {
     var overlay = require('overlay')
