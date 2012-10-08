@@ -18,6 +18,7 @@ ninja/
     package.json
     src/
         a.js
+        a-aio.js
         b.js
         c.js
         d.js
