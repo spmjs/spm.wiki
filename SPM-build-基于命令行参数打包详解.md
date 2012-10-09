@@ -68,7 +68,7 @@ seajs.config({
 那么我们目前可以基于下面命令进行打包合并.
 首先进入到app目录，然后执行下面命令:
 ```
-spm build --src=public -v --output.main=. -v --global-config=public/config/seajs.config --srouce=deploy
+spm build --src=public -v --output.main=. -v --global-config=public/config/seajs.config --source=deploy
 ```
 
 打包后的结果如下
