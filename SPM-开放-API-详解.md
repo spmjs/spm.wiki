@@ -13,10 +13,16 @@ build.run(options, function() {
   console.info('success');
 });
 ```
-具体 options 支持下面参数
-* base
+具体 options 支持下面参数：
+### 标准项目
+下面的参数主要用于标准的模块项目打包
+#### base (必选)
 设置模块打包目录，对于标准模块，一般情况下只需要设置这一个参数就够了。 
-* src
+
+### 非标准项目
+下面可以支持自由的目录结构，只要设置对应的参数，即可打包。
+
+#### src
 设置模块源文件目录，主要用于非标准目录结构. 用户可以通过这个参数指定需要打包模块的目录 `/projects/app`.
 这个的优先级会高于 base 的设置.
 ```
@@ -26,18 +32,24 @@ build.run(options, function() {
       moduleA.js
       moduleB.js
 ```
-* name
+#### name
 设置模块名称，主要用于模块的 id 生成。
-* version
+#### version
 设置模块版本，会体现在模块 id 中.
-* dist
+#### output
+设置打包输出规则，具体参看 [SPM 配置详解之output篇
+](https://github.com/seajs/spm/wiki/SPM-%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3%E4%B9%8Boutput%E7%AF%87)
+
+### 通用配置
+下面这些参数适用于任意情况
+
+#### dist
 设置打包后的模块部署的位置
-* with-debug
+#### with-debug
 用于设置生成debug文件的名称规则， 默认是 'debug', 用户如果不需要产生debug文件可以设置为'' or false
-* source
+#### source
 用户指定模块的源
-* output
-设置打包输出规则，具体参看 https://github.com/seajs/spm/wiki/SPM-%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3%E4%B9%8Boutput%E7%AF%87
+
 
 ### spm install
 用户把源中的模块快捷的安装到本地，支持依赖下载, 具体用法如下:
