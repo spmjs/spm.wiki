@@ -1,6 +1,6 @@
 目前SPM的核心功能已经支持nodejs的接口调用，下面是相关使用指南.
 
-### spm build
+## spm build
 模块打包，这个其实和命令行调用`spm build`比较类似，不过是通过显示的参数传递.具体用法和主要参数如下:
 
 ```
@@ -50,14 +50,73 @@ build.run(options, function() {
 #### source
 用户指定模块的源
 
+## spm upload
+和 `spm build`类似
+## spm deploy
+和 `spm build`类似
 
-### spm install
+## spm install
 用户把源中的模块快捷的安装到本地，支持依赖下载, 具体用法如下:
 ```
+var isntall = require('spm').getAction('install');
+var options = {
+    modules: ['jquery', 'widget'],
+    to: '/projects/temp'
+};
+
+install.run(options, function() {
+    console.info('install success!');
+});
+```
+具体 options 支持下面参数：
+#### modules
+需要install的模块名称, 会从源中查找对应的内容，一般有下面两种形式
+1. jquery
+2. jquery@1.7.2
+
+#### force
+强制更新
+
+#### to
+安装到那里
+
+#### from
+从那里获取模块信息，主要是设置源地址.
+
+## spm init
+初始化一个空项目.
 
 ```
-### spm init
+var init = require('spm').getAction('init');
+var options = {
+    projectName: 'projectName', 
+    base: '/project/modules'
+};
 
-### spm info
+init.run(options, function() {
+    console.info('init success!');
+});
+```
+具体 options 支持下面参数：
+#### base
+项目创建的目录地址.
+#### projectName
+项目名称，可选，如果没有设置的话，根据base的目录来作为项目名称, 比如 base为` /projects/module` 那项目名称为 module
 
-### spm env
+## spm env
+```
+var env = require('spm').getAction('env');
+var options = {
+   clean: true,
+   init: 'http://modules.seajs.org'
+};
+
+env.run(options, function() {
+    console.info('install success!');
+});
+```
+具体 options 支持下面参数：
+#### clean
+清除本地缓存，主要就是删除 `~/.spm/sources`下面的内容
+#### init
+从源中重新构建 `~/.spm/config.json` 配置文件。
