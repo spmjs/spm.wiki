@@ -9,6 +9,7 @@
 - [[SPM build 基于命令行参数打包详解]]
 - [[SPM 源详解]]
 - [[SPM 配置详解之output篇]]
+- [[SPM build 合并模块处理相关说明]]
 
 ## CMD
 
