@@ -81,7 +81,7 @@ seajs.use(['widget/1.0.2/widget', 'test/1.0.0/subModuleA'], function(widget, a) 
 });
 ```
 如果这样执行的话，我们就会看到文件请求不到，因为如果通过id映射到的模块，线上并不存在，因为我们只是发布了 module 这个模块，widget和subModuleA是存在于module中的。
- 那么我通过map把widget, subModuleA都映射到 test/1.0.0/module 上行？ 看运气，为什么？因为seajs有一个约定，就是如果你请求的模块是合并模块，当请求模块的 url 和模块本身解析的出来的不一致。遇到这种情况时，seajs 会默认把第一个模块作为整个合并模块的主模块进行返回。
+ 那么我通过map把widget, subModuleA都映射到 test/1.0.0/module 上行？ 看运气，为什么？因为seajs有一个约定，**就是如果你请求的模块是合并模块，当请求模块的 url 和模块本身解析的出来的不一致。遇到这种情况时，seajs 会默认把第一个模块作为整个合并模块的主模块进行返回。**
 所以这种需求的前提就是必须先把module.js这个模块给加载下来，然后才可以访问他合并的模块，一般有两种方式
 
 * script 直接把合并的代码script到页面中，然后在其后面就可以随意使用`seajs.use`了
