@@ -10,6 +10,7 @@
 - [[SPM 源详解]]
 - [[SPM 配置详解之output篇]]
 - [[SPM build 合并模块处理相关说明]]
+- [[SPM 开放 API 详解]]
 
 ## CMD
 
