@@ -2,7 +2,7 @@ spm build 打包支持模块的合并，目前对于合并模块的使用有些�
 
 ### 为什么需要合并？
 * 代码的开发和维护
-在开发的时候，我们可以根据整体模块的特性，内部拆分成多个子模块，然后在开发完成后，可以合并成一个或2个模块对外提供服务，比如我们arale中的 [widget](https://github.com/aralejs/widget/tree/master/src)
+在开发的时候，我们可以根据整体模块的特性，内部拆分成多个子模块，然后在开发完成后，可以合并成一个或多个模块对外提供服务，比如我们arale中的 [widget](https://github.com/aralejs/widget/tree/master/src)
 他内部其实有4个模块，但是对外的只有2个模块:
 ```
 widget/
