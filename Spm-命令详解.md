@@ -6,7 +6,9 @@ SPM 主要有以下命令
 其中也支持几个命令行参数来改变默认打包的行为
 
 ### spm build
-项目打包. 主要是根据用户的**package.json**来打包标准模块项目.
+项目打包. 支持默认项目打包和任意目录结构打包，执行的过程有所不同，具体详情参看:
+* [SPM build 默认目录结构](https://github.com/seajs/spm/wiki/SPM-build-%E4%BD%BF%E7%94%A8%E5%85%A5%E9%97%A8(%E4%B8%80))
+* [SPM build 任意目录结构](https://github.com/seajs/spm/wiki/SPM-build-%E4%BD%BF%E7%94%A8%E5%85%A5%E9%97%A8(%E4%BA%8C))
 
 ### spm upload
 项目打包，并把打包好的内容，部署到用户指定的源中.
@@ -17,7 +19,7 @@ spm upload --only // 仅执行上传命令.
 ### spm deploy
 项目打包，并部署到源中和用户配置的服务器上.
 ```
-spm deploy --local=dist // 支持本地模块的部署.
+spm deploy --local=dist // 支持本地模块的部署. dist可以是本地任意目录.
 
 spm deploy  // 部署到远程服务器, 通过ssh 来完成，需要一些配置
 ## 相关配置
@@ -44,18 +46,25 @@ spm deploy  // 部署到远程服务器, 通过ssh 来完成，需要一些配�
 根据用户指定，把模块安装到本地. 如果模块依赖的其他模块，也会把依赖的模块下载到本地.
 ```
 spm install jquery
+spm install widget // 支持依赖下载.
 ```
 
-### spm search
+### spm info
 查找指定模块信息. 主要显示当前模块的版本信息，和子模块内容.
 ```
-spm search jquery
-spm search widget
+spm info jquery
+spm info widget
 ```
 
 ### spm transport
-根据用户写的 transport文件，把一个非标准模块，转换为标准的CMD模块，相关例子可以参看:
+根据用户写的 transport文件，把一个非标准模块，转换为标准的CMD模块，相关**transport**的语法例子可以参看:
 http://modules.seajs.org/jquery/transport.js
+http://modules.seajs.org/underscore/transport.js
+```
+spm transport jquery/
+spm transport jquery/transport.js
+spm transprort **/*.js // 批处理，transport的js文件，必须包含 **transport**.
+```
 ### spm env
 用户本地spm 环境清理，主要用来清除本地缓存.
 ```
@@ -69,7 +78,7 @@ spm search -p 8002  // 指定端口
 spm server --proxy=modules.seajs.org // 指定代理.
 ```
 
-## 插件直接执行类
+## 工具类
 目前有些功能相对比较独立的插件，可以单独执行
 
 ### spm concat
