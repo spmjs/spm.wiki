@@ -1,4 +1,4 @@
-**SPM** 可以简单的认为就是一个项目打包工具(`spm build`)，他的执行过程就是把我们在开发中的模块给规范化([CMD](https://github.com/seajs/seajs/issues/242)) ，其中还会进行依赖分析，并根据一些参数配置进行些优化操作，比如合并压缩等。这样以便更好的把代码部署到生产环境中.
+**SPM** 可以简单的认为就是一个项目打包工具 `spm build`，他的执行过程就是把我们在开发中的模块给规范化([CMD](https://github.com/seajs/seajs/issues/242)) ，其中还会进行依赖分析，并根据一些参数配置进行些优化操作，比如合并压缩等。这样以便更好的把代码部署到生产环境中.
 下面我们还是来通过一个例子来说明如何把**SPM**应用到你的项目当中.
 开始之前首先要安装SPM了，如何安装参看 [安装指南](https://github.com/seajs/spm/wiki/Spm-%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97)
 > 目前 SPM 有推荐的[目录结构](https://github.com/seajs/spm/wiki/%E7%9B%AE%E5%BD%95%E7%BB%93%E6%9E%84)和[配置](https://github.com/seajs/spm/wiki/package.json)，但是用户也可以使用任意的目录结构，不过在打包的时候需要通过参数来提供打包需要的信息. 下面的演示我们主要是针对默认的目录结构的.
