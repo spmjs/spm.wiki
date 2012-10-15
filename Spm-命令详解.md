@@ -8,7 +8,7 @@ SPM 主要有以下命令
 ### spm build
 项目打包. 支持默认项目打包和任意目录结构打包，执行的过程有所不同，具体详情参看:
 * [SPM build之默认目录结构](https://github.com/seajs/spm/wiki/SPM-build-%E4%B9%8B%E9%BB%98%E8%AE%A4%E7%9B%AE%E5%BD%95%E7%BB%93%E6%9E%84)
-* [SPM build之任意目录结构](https://github.com/seajs/spm/wiki/SPM-build-%E4%B9%8B%E4%BB%BB%E6%84%8F%E7%9B%AE%E5%BD%95%E7%BB%93%E6%9E%84)
+* [SPM build之任意目录结构](https://github.com/seajs/spm/wiki/Spm-build-%E4%B9%8B%E8%87%AA%E5%AE%9A%E4%B9%89%E7%9B%AE%E5%BD%95%E7%BB%93%E6%9E%84)
 
 ### spm upload
 项目打包，并把打包好的内容，部署到用户指定的源中.
