@@ -85,6 +85,7 @@ spm server --proxy=modules.seajs.org // 指定代理.
 合并文件， 目前此功能比较简单，就是简单的合并，和`cat`命令类似.
 ```
 spm concat src/*.js --dest=all.js
+spm concat a.js b.js --dest=ab.js
 
 ```
 ### spm min
