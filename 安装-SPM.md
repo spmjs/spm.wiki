@@ -1,4 +1,5 @@
 首先需要安装 node 和 npm: http://nodejs.org/#download
+
 注意：新版 node 自带 npm，不需要独立安装
 
 然后有两种安装方式:
