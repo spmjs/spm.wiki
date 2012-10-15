@@ -97,8 +97,6 @@ spm min src/**/*.js --dist=target // 压缩src目录中，并递归查询对应�
 
 # 可以通过 dest启动压缩合并功能
 spm min src/*.js --dest=all.js // 压缩src下面的所有文件，并合并产生all.js
-
-spm min ab.js --dist=ab-min.js
 ```
 
 ### spm lint
