@@ -85,6 +85,7 @@ spm server --proxy=modules.seajs.org // 指定代理.
 合并文件， 目前此功能比较简单，就是简单的合并，和`cat`命令类似.
 ```
 spm concat src/*.js --dest=all.js
+
 spm concat a.js b.js --dest=ab.js
 
 ```
@@ -96,6 +97,8 @@ spm min src/**/*.js --dist=target // 压缩src目录中，并递归查询对应�
 
 # 可以通过 dest启动压缩合并功能
 spm min src/*.js --dest=all.js // 压缩src下面的所有文件，并合并产生all.js
+
+spm min ab.js --dist=ab-min.js
 ```
 
 ### spm lint
