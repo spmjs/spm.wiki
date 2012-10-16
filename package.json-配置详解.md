@@ -1,6 +1,6 @@
 package.json 位于模块根目录下，提供模块的信息以及 spm 的打包配置。
 
-一个典型的 package 看起来像是下面这样的：
+一个完整的 package 看起来类似于下面这样的：
 
 ```
 {
@@ -39,3 +39,8 @@ package.json 位于模块根目录下，提供模块的信息以及 spm 的打�
     "sources": ["http://modules.seajs.org"]
 }
 ```
+
+#### 必填项
+
+*    name: 模块名只能包含小写字母数字和中划线
+* version: 版本号由 3 组数字组成 major.minor.bugfix 开发时版本号应该加上后缀 -dev，例如 1.1.3-dev
