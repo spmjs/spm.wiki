@@ -39,17 +39,24 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
 }
 ```
 
-如你所见，绝大部分配置项都非常简单，在对所有的配置项进行整体简绍后，针对复杂的配置项会单独给出详细说明。
+#### 必填项
+- name: 模块名，只能包含小写字母数字和中划线。
+- version: 版本号，由 3 组数字组成 major.minor.bugfix 。时版本号应该加上后缀 -dev，例如 1.1.3-dev。
 
-- name: （必须）模块名，只能包含小写字母数字和中划线。
-- version: （必须）版本号，由 3 组数字组成 major.minor.bugfix 。时版本号应该加上后缀 -dev，例如 1.1.3-dev。
+#### 推荐项
 
-- license: 请务必注明，以方便他人确认是否可用
-- dependencies: 你依赖的模块有哪些, 这个在打包过程中会进行依赖替换，和seajs.config中的alias比较相像.
-- description: 描述你的模块
-- author: 作者信息
-- repository: 项目地址
-    如果你的 repo 里有多个模块你应该指定一个 path
+- description: 模块描述。
+- homepage: 项目主页。
+- author: 作者。
+- license: 许可。
+- repository: 源码仓库。
+- bugs: bug 报告。
+- dependencies: 你依赖的模块有哪些, 这个在打包过程中会进行依赖替换，和 [seajs.config](link-to-seajs-doc) 中的 alias 比较相像。
+- devDependencies: {{1.描述 2.与dependencies的区别}}。
+- tests: 测试用例。{{ 例子中的 ninja 什么的指向哪里？}}。
+
+如果你的 repo 里有多个模块你应该指定一个 path：
+
     ```
     "repository": {
         "type": "git",
@@ -57,10 +64,13 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
         "path": "path/to/your/module"
     }
     ```
-- bugs: 如果有 bug，别人应该去哪里向你提 bug
-- tests: 测试用例
 
-- parent: 
-- root: 默认为 ""，第三方开发者不填 root。
-- output: 默认无合并，将 src 里的文件 build 到 dist。
-- sources: 源，你的依赖模块从哪里查找，可以配置多个源，默认指向 http://modules.seajs.org, 用户可以搭建自己的源服务。
+
+#### 选填项
+
+- parent: {{描述}}。
+- root: {{描述}}。默认为 ""，第三方开发者不填 root。
+- output: {{描述}}。默认无合并，将 src 里的文件 build 到 dist。
+- sources: 指定 [源](link-to-source-introduction)，可以以数组形式指定多个。依赖的模块将从这些指定的源中进行查找。默认为 http://modules.seajs.org。
+
+
