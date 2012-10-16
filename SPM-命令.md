@@ -129,6 +129,15 @@ spm transport jquery/transport.js
 spm transport **/*.js // 批处理操作。
 ```
 
+## spm server
+启动源服务
+
+    spm server [options]
+
+### options
+* -p --port 指定 web 服务端口
+* --proxy 给此服务指定代理付服务，当模块在当前源中没有找到的话，回去代理服务中查询。
+
 
 
 
