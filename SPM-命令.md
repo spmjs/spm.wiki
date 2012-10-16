@@ -95,11 +95,38 @@ spm install arale.widget@1.0.2 // {{root}}.{{name}}@{{verison}}
 spm env [options]
 ```
 ### options
-* --clean 清楚本地缓存。
+* --clean 清除本地缓存。
 
 ### examples
 ```
 spm env --clean
+```
+
+## spm info
+查找指定模块信息. 主要显示当前模块的版本信息，和子模块内容.
+
+    spm info [module]
+
+### examples
+```
+spm info jquery
+spm info widget
+spm info alipay.xbox
+```
+
+## spm transport
+根据用户写的 transport文件，把一个非标准模块，转换为标准的CMD模块.
+
+    spm transport [options] transport.js
+
+### options
+* -f --force 是否对已经转换的内容进行覆盖。
+* --dev 是否获取开发版本。
+
+### examples
+```
+spm transport jquery/transport.js
+spm transport **/*.js // 批处理操作。
 ```
 
 
