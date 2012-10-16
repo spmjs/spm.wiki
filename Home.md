@@ -17,7 +17,7 @@
 	* 在 nodejs 中使用 spm
 * API 文档
 	* [[SPM 命令]]
-	* [[package.json 配置详解]]
+	* [[package.json 配置]]
 	* [[SPM 插件]]
 * 其他文档
 	* SPM build 中模块解析流程
