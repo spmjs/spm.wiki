@@ -65,7 +65,7 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
 - tests: 测试用例。{{ 例子中的 ninja 什么的指向哪里？}}。
 - bugs: bug 报告。
 
-**注意** ：如果你的 repo 里有多个模块你应该指定一个 path：
+**注意** ：如果你的 repository 里有多个模块你应该指定一个 path：
     
 ```
 "repository": {
