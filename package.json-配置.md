@@ -51,7 +51,7 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
 - license: 许可。
 - repository: 源码仓库。
 - bugs: bug 报告。
-- dependencies: 你依赖的模块有哪些, 这个在打包过程中会进行依赖替换，和 [seajs.config](link-to-seajs-doc) 中的 alias 比较相像。
+- dependencies: 模块依赖, 打包过程中据此依赖替换。请参考 [seajs.config](link-to-seajs-doc) 中的 alias 配置。
 - devDependencies: {{1.描述 2.与dependencies的区别}}。
 - tests: 测试用例。{{ 例子中的 ninja 什么的指向哪里？}}。
 
@@ -70,7 +70,7 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
 
 - parent: {{描述}}。
 - root: {{描述}}。默认为 ""，第三方开发者不填 root。
-- output: {{描述}}。默认无合并，将 src 里的文件 build 到 dist。
+- output: {{描述}}。默认无合并，将 src 里的文件 build 到 dist。详细说明参见 “[package.json 配置：output](link-to-output)”。
 - sources: 指定 [源](link-to-source-introduction)，可以以数组形式指定多个。依赖的模块将从这些指定的源中进行查找。默认为 http://modules.seajs.org。
 
 
