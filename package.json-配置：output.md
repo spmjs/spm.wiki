@@ -1,6 +1,36 @@
 目前整个配置文件中最复杂的一个部分就是**output**配置，目前支持很多输出规则，而且也比较灵活，后续还会支持用户进行扩展。下面的内容会详细的说明具体的输出规则。
 
-下面是一个基本含盖所有情况的配置:
+假定一个模块叫 outputTest,文件结构如下：
+
+```
+outputTest/
+    dist/
+    src/
+        a.js
+        b.js
+        c.js
+    package.json
+    ...
+```
+
+模块的 package 配置如下：
+
+```
+{
+    "name": "outputTest",
+    "root": "",
+    "version": "0.0.1",
+    "dependencies": {
+      "widget": "1.0.0",
+      "jquery": "1.7.2",
+      "$": "jquery/1.7.2/jquery"
+    },
+    "output": {
+      ...
+    }
+}
+
+```
 
 ```
 {
