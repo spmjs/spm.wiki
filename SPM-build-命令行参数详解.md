@@ -65,19 +65,17 @@ seajs.config({
 
 ```
 
-那么我们目前可以基于下面命令进行打包合并.
+那么我们目前可以基于下面命令进行打包合并。首先我们看下我们的最基本的需求:
+* 打包项目并部署到 deploy 目录中。
 首先进入到app目录，然后执行下面命令:
 ```
-spm build --src=public -v --output.main=. -v --global-config=public/config/seajs.config --source=deploy
+spm deploy --src=public --output.main=. --global-config=public/config/seajs.config --local=deploy
 ```
 
 打包后的结果如下
 ```
 // 目录结构
 app/
-  dist/
-    main-debug.js
-    main.js
   deploy/
     public/
       main.js
@@ -123,21 +121,22 @@ define("public/main-debug", ["./core/js/config-debug", "./core/js/utils-debug", 
 });
 
 ```
-上面的命令含义就是以**public**目录作为源码，然后会加载seajs.config作为我们的全局配置文件(主要是使用alias),然后会把用户指定的main模块进行合并, 合并规则是合并全部内部模块依赖.
+好了，下面就解释下上面命令涉及到的参数.
+* src 指定打包的原文件目录
+* output 指定模块输出规则, 目前的含义就是输出 main模块，并合并内部依赖。
+* global-config 配置加载，可以加载一些配置被项目使用，具体的配置内容可以参看其他文档，不过为了方便用户我们也可以加载seajs.config内容，其中主要是会把alias和dependencies进行了映射.
+* local 指定部署的目录，会把打包好的模块，按照id生成到指定的目录中去的。
 
 其中还有几个参数需要说明下:
 
-1. root 模块的namespace,比如用户可以对整体的模块进行分类.
+* root 模块的namespace,比如用户可以对整体的模块进行分类. 用户可以通过`--root=js`的形式来指定.
 
-2. name 由于我们执行打包的模块必须有一个名字，所以当没有发现name的配置时，如果配置了src会以src的内容作为name也就是相当于模块文件的根目录. 用户可以`--name=module` 来指定
+* name 由于我们执行打包的模块必须有一个名字，所以当没有发现name的配置时，如果配置了src会以src的内容作为name也就是相当于模块文件的根目录. 用户可以通过`--name=module` 来指定
 
-3. version 目前我们对于所有的模块都约定会有一个版本，用户可以通过`--version=1.0.0`来进行指定，这样会在模块id的中有体现，但是用户也可以选择无版本状态，这样生成模块id就会是`模块名称+模块文件的具体位置`.
+* version 目前我们对于所有的模块都约定会有一个版本，用户可以通过`--version=1.0.0`来进行指定，这样会在模块id的中有体现，但是用户也可以选择无版本状态，这样生成模块id就会是`模块名称+模块文件的具体位置`.
 
-4. dist 打包后输出的位置. 默认执行目录下面的dist目录，用户可以通过`--dist=dist`进行指定. 需要注意的是打包后的文件是直接被存放到根目录中的，这样的文件是不能直接被seajs进行使用的，如果要使用seajs进行加载还需要把模块部署到和id进行对应的目录中去.
-
-5. global-config 配置加载，可以加载一些配置被项目使用，具体的配置内容可以参看其他文档，不过为了方便用户我们也可以加载seajs.config内容，其中主要是会把alias和dependencies进行了映射.
-
-6. source 源配置，在这个里面主要是用来生成模块的标准目录。
+* dist 打包后输出的位置. 默认执行目录下面的dist目录，用户可以通过`--dist=dist`进行指定. 需要注意的是打包后的文件是直接被存放到根目录中的，这样的文件是不能直接被seajs进行使用的，如果要使用seajs进行加载还需要把模块部署到和id进行对应的目录中去.
+* source 可以指定本地源，用于读取依赖的模块信息. 这个参数和 deploy 的local有类似之处，在执行命令完成后，都会按照模块的id生成标准的模块内容.
 
 
 
