@@ -46,7 +46,7 @@ spm build --source=http://modules.seajs.org // 指定源服务。
 ### options
 `spm build`的参数对于`spm upload`都适用。
 
-* --only 对当前目录处理好的模块文件执行 **upload** 操作，不会重新执行打包操作。
+* --only : 对当前目录处理好的模块文件执行 **upload** 操作，不会重新执行打包操作。
 
 ### examples
 ```
@@ -60,7 +60,7 @@ spm upload --only
 
 ### options
 `spm build`的参数对于`spm upload`都适用。
-* --local 可以指定本地部署。
+* --local : 可以指定本地部署。
 
 ### examples
 ```
@@ -74,11 +74,11 @@ spm deploy --local=../../public
     spm install [options]
 
 ### options
-* --from 指定从那里获取需要安装的模块，默认从用户配置的源中安装。
-* -f --force 如果发现已经安装需要的模块，是否强制覆盖。
-* --to 可以指定模块安装的目录。
-* -v --verbose 打印调试信息。
-* --encoding 指定文件处理编码，默认**utf8**
+* --from : 指定从那里获取需要安装的模块，默认从用户配置的源中安装。
+* -f --force : 如果发现已经安装需要的模块，是否强制覆盖。
+* --to : 可以指定模块安装的目录。
+* -v --verbose : 打印调试信息。
+* --encoding : 指定文件处理编码，默认**utf8**
 
 ### examples
 ```
@@ -95,7 +95,7 @@ spm install arale.widget@1.0.2 // {{root}}.{{name}}@{{verison}}
 spm env [options]
 ```
 ### options
-* --clean 清除本地缓存。
+* --clean : 清除本地缓存。
 
 ### examples
 ```
@@ -120,8 +120,8 @@ spm info alipay.xbox
     spm transport [options] transport.js
 
 ### options
-* -f --force 是否对已经转换的内容进行覆盖。
-* --dev 是否获取开发版本。
+* -f --force : 是否对已经转换的内容进行覆盖。
+* --dev : 是否获取开发版本。
 
 ### examples
 ```
@@ -135,9 +135,10 @@ spm transport **/*.js // 批处理操作。
     spm server [options]
 
 ### options
-* -p --port 指定 web 服务端口
-* --proxy 给此服务指定代理付服务，当模块在当前源中没有找到的话，回去代理服务中查询。
-
+* -p --port : 指定 web 服务端口
+* --proxy : 给此服务指定代理付服务，当模块在当前源中没有找到的话，回去代理服务中查询。
+* -v --verbose : 打印调试信息。
+* --encoding : 指定文件处理编码，默认**utf8**
 
 
 
