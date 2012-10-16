@@ -8,34 +8,36 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
     "homepage": "http://example.com/project/ninja",
     "author": "name <name@email.com>",
     "license": "MIT",
-    "repository": {
-        "type": "git",
-        "url": "https://github.com/name/ninja"
-    },
-    "bugs": {
-        "email": "your@email.com"
-        "url": "https://github.com/name/ninja/issues"
-    },
-    "dependencies": {
-        "overlay": "1.2.1",
-        "jquery": "1.7.2",
-        "templatable": "widget/1.7.2/templatable"
-    },
+    
+    "sources": ["http://modules.seajs.org"],
     "devDependencies": {
         "base": "1.1.8",
         "overlay": "overlay/develop/overlay",
         "jquery": "1.7.2",
         "templatable": "widget/1.7.3/templatable"
     },
-    "tests": ["ninja", "ninja-model"],
-    "parent": "../package.json",
-    "root": "#",
+    
+    "dependencies": {
+        "overlay": "1.2.1",
+        "jquery": "1.7.2",
+        "templatable": "widget/1.7.2/templatable"
+    },
     "output": {
         "a.js": ".",
         "a-aio.js": "*", 
         "d.js": ["d.js"]
     },
-    "sources": ["http://modules.seajs.org"]
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/name/ninja"
+    },
+    "tests": ["ninja", "ninja-model"],
+    "bugs": {
+        "email": "your@email.com"
+        "url": "https://github.com/name/ninja/issues"
+    },
+    "parent": "../package.json",
+    "root": "#"
 }
 ```
 
