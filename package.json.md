@@ -8,6 +8,7 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
     "homepage": "http://example.com/project/ninja",
     "author": "name <name@email.com>",
     "license": "MIT",
+    "parent": "../package.json",
     
     "sources": ["http://modules.seajs.org"],
     "devDependencies": {
@@ -36,7 +37,6 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
         "email": "your@email.com"
         "url": "https://github.com/name/ninja/issues"
     },
-    "parent": "../package.json",
     "root": "#"
 }
 ```
