@@ -3,20 +3,21 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
 ```
 {
     "name": "ninja",
-    "parent": "../package.json",
     "version": "1.0.0",
-    "root": "#",
     "description": "description of ninja",
     "homepage": "http://example.com/project/ninja",
     "author": "name <name@email.com>",
+    "license": "MIT",
+    "parent": "../package.json",
+    "root": "#",
     "repository": {
         "type": "git",
         "url": "https://github.com/name/ninja"
     },
     "bugs": {
+        "email": "your@email.com"
         "url": "https://github.com/name/ninja/issues"
     },
-    "license": "MIT",
     "dependencies": {
         "overlay": "1.2.1",
         "jquery": "1.7.2",
@@ -38,6 +39,7 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
 }
 ```
 
+如你所见，绝大部分配置项都非常简单，在对所有的配置项进行整体简绍后，对于复杂的配置项会单独给出详细说明。
 
 ### 必填项：
 
@@ -63,17 +65,6 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
     "type": "git",
     "url": "http:github.com/name.repo.git",
     "path": "path/to/your/module"
-}
-```
-
-#### bugs
-
-如果你还想用 email 的话：
-
-```
-"bugs": {
-    "email": "your@email.com",
-    "url": "https://github.com/name/repo/issues"
 }
 ```
 
