@@ -6,32 +6,33 @@
 下面是一个简单的目录结构: 下面的例子来自社区用户，具体可以参看 https://github.com/seajs/spm/issues/316
 
 ```
-    ├── assets # common modules and the third-party libaries
-    │   ├── backbone
-    │   │   └── 0.9.2
-    │   │       ├── backbone-min.js
-    │   │       └── backbone.js
-    │   ├── seajs
-    │   │   └── 1.2.1
-    │   │       ├── sea-min.js
-    │   │       └── sea.js
-    │   ├── ...
-    │   ├── plugin-tracker.js
-    │   ├── ... # common seajs plugins as plugin-tracker
-    │   └── css
-    │       └── reset.css
-    ├── css
-    ├── imgs
-    ├── index.html
-    └── js  # a lot of app's custom modules
-        └── app
-             ├── bootstrap.js
-             ├── models
-             │   └── nearbydeals.js
-             ├── template.js
-             ├── views
-             │   └── nearbydeals.js
-             └── ...
+ ── assets # common modules and the third-party libaries
+│   ├── backbone
+│   │   └── 0.9.2
+│   │       ├── backbone-min.js
+│   │       └── backbone.js
+│   ├── seajs
+│   │   └── 1.2.1
+│   │       ├── sea-min.js
+│   │       └── sea.js
+│   ├── ...
+│   ├── plugin-tracker.js
+│   ├── ... # common seajs plugins as plugin-tracker
+│   └── css
+│       └── reset.css
+├── css
+├── imgs
+├── index.html
+└── js  # a lot of app's custom modules
+    └── app
+         ├── bootstrap.js
+         ├── models
+         │   └── nearbydeals.js
+         ├── template.js
+         ├── views
+         │   └── nearbydeals.js
+         └── ...
+     package.json
 ```
 目录含义：
 * assets 目录下主要存放不经常变的通用模块、通用资源文件和第三方类库
@@ -58,11 +59,15 @@ spm deploy --src=app --local=../../
 spm deploy --src=app --output.bootstrap=.
 ```
 这个命令的含义就是输出bootstrap这个模块，并会合并他内部的依赖模块.
-由于命令行参数有限制，对于有些输出规则不太好描述，更多规则可以参看 https://github.com/seajs/spm/issues/219 。
+由于命令行参数有限制，对于有些输出规则不太好通过命令行参数来描述，这样通过配置文件的方式是更好的选择。
+命令行 output 规则描述可以参看：https://github.com/seajs/spm/issues/219 
+配置   output 规则描述可以参看 [output 配置详解](https://github.com/seajs/spm/wiki/SPM-%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3%E4%B9%8Boutput%E7%AF%87)
+那么就看看如何加载配置文件呢：
+1. 在js目录中添加 package.json 文件。这样 SPM 在执行的时候就会默认进行加载
+2. 也可以通过 --global-config 进行加载.
+```
+spm deploy --src=app --gobal-config=../config.json --local=../../
+```
+最终执行完，就会在assets中生成一个app目录，里面的模块就是已经处理好的模块了.
 
-所以如果输出的模块比较多的话，通过配置文件的方式是更好的选择。
-具体配置内容可以参看 [output 配置详解](https://github.com/seajs/spm/wiki/SPM-%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3%E4%B9%8Boutput%E7%AF%87)
-那么我们如何加载配置文件呢：
-1. 在js目录中添加 package.json 文件
-2. 通过 --global-config 进行加载.
-
+> 需要注意的是在这种情况下模块 ID 的生成是根据当前模块目录的位置来决定的，比如**bootstrap.js**他的 ID 就为 `app/bootstrap`. 
