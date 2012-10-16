@@ -51,7 +51,7 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
 - license: 许可。
 - repository: 源码仓库。
 - bugs: bug 报告。
-- dependencies: 模块依赖, 打包过程中据此依赖替换。请参考 [seajs.config](link-to-seajs-doc) 中的 alias 配置。
+- dependencies: 模块依赖, 打包过程中据此进行依赖替换。请参考 [seajs.config](link-to-seajs-doc) 中的 alias 配置。
 - devDependencies: {{1.描述 2.与dependencies的区别}}。
 - tests: 测试用例。{{ 例子中的 ninja 什么的指向哪里？}}。
 
