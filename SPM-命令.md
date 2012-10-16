@@ -37,6 +37,72 @@ spm build --src=app // 指定需要处理的模块目录。
 spm build --global-config=../config.json // 加载额外的配置文件。
 spm build --source=http://modules.seajs.org // 指定源服务。
 ```
+## spm upload
+
+构建 cmd 模块。并上传到指定的源服务中。
+
+    spm upload [options]
+
+### options
+`spm build`的参数对于`spm upload`都适用。
+
+* --only 对当前目录处理好的模块文件执行 **upload** 操作，不会重新执行打包操作。
+
+### examples
+```
+spm upload --only
+```
+## spm deploy
+
+构建 cmd 模块。上传到指定的源服务中, 并把模块部署到指定的位置。
+
+    spm deploy [options]
+
+### options
+`spm build`的参数对于`spm upload`都适用。
+* --local 可以指定本地部署。
+
+### examples
+```
+spm deploy --local=../../public
+```
+
+## spm install
+
+安装指定的 cmd 模块到本地。
+
+    spm install [options]
+
+### options
+* --from 指定从那里获取需要安装的模块，默认从用户配置的源中安装。
+* -f --force 如果发现已经安装需要的模块，是否强制覆盖。
+* --to 可以指定模块安装的目录。
+* -v --verbose 打印调试信息。
+* --encoding 指定文件处理编码，默认**utf8**
+
+### examples
+```
+spm install jquery
+spm install widget // 支持依赖下载.
+spm install jquery@1.7.2
+spm install arale.widget@1.0.2 // {{root}}.{{name}}@{{verison}}
+```
+
+## spm env
+
+对 spm 本地环境进行清理。
+```
+spm env [options]
+```
+### options
+* --clean 清楚本地缓存。
+
+### examples
+```
+spm env --clean
+```
+
+
 
 
 
