@@ -63,6 +63,7 @@ spm deploy --src=app --output.bootstrap=.
 * 命令行 output 规则描述可以参看：https://github.com/seajs/spm/issues/219 
 * 配置   output 规则描述可以参看 [output 配置详解](https://github.com/seajs/spm/wiki/SPM-%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3%E4%B9%8Boutput%E7%AF%87)
 那么就看看如何加载配置文件呢：
+### 配置加载
 1. 在js目录中添加 package.json 文件。这样 SPM 在执行的时候就会默认进行加载
 2. 也可以通过 --global-config 进行加载.
 ```
