@@ -1,4 +1,4 @@
-package.json 位于模块的根目录下，提供模块的信息以及 spm 的打包配置。
+package.json 位于模块的根目录下，提供模块的信息以及 spm 的打包配置。一个较完整的 package 文件看起来如下：
 
 ```
 {
@@ -57,13 +57,13 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
 
 如果你的 repo 里有多个模块你应该指定一个 path：
 
-    ```
-    "repository": {
-        "type": "git",
-        "url": "http:github.com/name.repo.git",
-        "path": "path/to/your/module"
-    }
-    ```
+```
+"repository": {
+    "type": "git",
+    "url": "http:github.com/name.repo.git",
+    "path": "path/to/your/module"
+}
+```
 
 
 #### 选填项
