@@ -71,3 +71,11 @@ spm deploy --src=app --gobal-config=../config.json --local=../../
 最终执行完，就会在assets中生成一个app目录，里面的模块就是已经处理好的模块了.
 
 > 需要注意的是在这种情况下模块 ID 的生成是根据当前模块目录的位置来决定的，比如**bootstrap.js**他的 ID 就为 `app/bootstrap`. 
+
+### 版本控制
+那有人问了，那我们是否也能像默认项目一样对我们的模块也提供版本控制呢？答案是可以的，只要提供相应的参数**version**即可。
+version的添加也是一样，可以通过配置文件和命令行的参数.
+```
+spm deploy --src=app --global-config=../config.json --local=../../ --version=1.0.0
+```
+> 那么现在对应的**bootstrap.js**他的 ID 就为 `app/1.0.0/bootstrap`.  其中版本号也会在生成到 assets 中的目录中有体现.
