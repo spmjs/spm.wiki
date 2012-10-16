@@ -68,9 +68,9 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
 
 #### 选填项
 
-- parent: {{描述}}。
-- root: {{描述}}。默认为 ""，第三方开发者不填 root。
-- output: {{描述}}。默认无合并，将 src 里的文件 build 到 dist。详细说明参见 “[package.json 配置：output](link-to-output)”。
+- parent: 可以指定继承的配置文件，对于多个模块公共部分我们可以抽象一个公用的配置。
+- root: 模块分组， 比如可以根据业务的不同对模块进行分类。默认为 ""，第三方开发者不填 root。
+- output: 模块输出规则。一个项目可以指定对外输出那些模块，其中如果缺少此配置，将 会把 src 里的文件 build 到 dist。详细说明参见 “[package.json 配置：output](link-to-output)”。
 - sources: 指定 [源](link-to-source-introduction)，可以以数组形式指定多个。依赖的模块将从这些指定的源中进行查找。默认为 http://modules.seajs.org。
 
 
