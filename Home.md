@@ -21,10 +21,10 @@
 	
 ### API 文档
 * 配置
-	* package.json
-		* output
+	* [[package.json]]
+		* [output](package.json: output)
 		* {{其他需要单独拎出来说的配置}}
-		* 全局配置：~/.spm/config.json
+		* [[全局配置: ~/.spm/config.json]]
 * [[命令行参数]]
 * [[在 Node 中调用]]
 
