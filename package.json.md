@@ -60,7 +60,7 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
 #### 打包发布时配置
 
 - dependencies: 模块依赖, 打包过程中据此进行依赖替换。可参考 [seajs.config](link-to-seajs-doc) 中的 alias 配置。
-- output: 模块输出规则。如果不指定，将会把 src 里的文件全部 build 到 dist。详细说明参见 “[package.json 配置：output](link-to-output)”。
+- output: 模块输出规则。如果不指定，将会把 src 里的文件全部 build 到 dist。详细说明参见 “[[package.json : output]]”。
 - repository: 源码仓库。
 - tests: 测试用例。{{ 例子中的 ninja 什么的指向哪里？}}。
 - bugs: bug 报告。
