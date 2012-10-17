@@ -22,7 +22,7 @@
 * 配置
 	* [[package.json]]
 		* [output](https://github.com/seajs/spm/wiki/package.json-:-output)
-		* [output](https://github.com/seajs/spm/wiki/package.json-:-spmConfig)
+		* [spmConfig](https://github.com/seajs/spm/wiki/package.json-:-spmConfig)
 		* [[全局配置: ~/.spm/config.json]]
 		* 对自定义目录结构的支持
 * [[命令行参数]]
