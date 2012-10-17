@@ -39,5 +39,5 @@
 
 ### 讨论和报告 Bug
 
-* 查看所有 [issue](https://github.com/seajs/spm/issues)
-* 新建 [issue](https://github.com/seajs/spm/issues/new)
+* [查看所有 issue](https://github.com/seajs/spm/issues)
+* [新建 issue](https://github.com/seajs/spm/issues/new)
