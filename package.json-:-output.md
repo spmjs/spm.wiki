@@ -77,6 +77,10 @@ dist/
 
 和 **模块内合并依赖类** 类似，不同的是输出的 a.js 除了包含 b.js 和 c.js 外，还会包含 jQuery 的内容。
 
+**注意**：
+这个和上面的内部合并依赖类似，配置中的 a.js 必须是在 src 中存在的文件名
+
+
 ### 数组依赖合并
 
 ```
@@ -90,10 +94,9 @@ dist/
 
 
 ```
-"exclude-merge-a.js": {
-    "main": "main.js",
+"a.js": {
     "includes": ".",
-    "excludes": ["a.js"]
+    "excludes": ["b.js"]
 }
 ```
 
@@ -101,14 +104,43 @@ dist/
 
 
 ```
-"exclude-merge-b.js": {
-    "main": "main.js",
+"a.js": {
     "includes": "*",
     "excludes": ["#widget/1.0.0/widget"]
 }
 ```
 
-和全依赖一样，不过排除了widget这个模块.
+```
+"*": {
+    "excludes": ['#jquery/1.7.2/jquery']
+},
+"a.js": {
+    "includes": "*",
+},
+"b.js": "*"
+```
+
+我们也支持全局形式的模块排除，这样对于a.js, 还是 b.js 都会被排除 jquery 这个模块。
+
+### 自定义模块文件的输出合并
+
+```
+"new_module.js": {
+    "main": "a.js",
+    "includes": "*",
+    "excludes": ["#widget/1.0.0/widget"]
+}
+```
+
+build 后输出：
+
+```
+dist/
+	new_module.js
+	new_module-debug.js
+```
+
+通过这种方式，我们可以输出一个并不在源文件中存在的模块。
 
 ### 资源文件输出
 我们也支持资源文件的输出
@@ -165,6 +197,11 @@ https://github.com/isaacs/node-glob
       "exclude-merge-b.js": {
         "includes": "*",
         "excludes": ["#widget/1.0.0/widget"]
+      },
+      "new_module.js": {
+         "main": "a.js",
+         "includes": "*",
+         "excludes": ["#widget/1.0.0/widget"]
       },
       "*": {
         "excludes": ["#jquery/1.7.2/jquery", "plugins/p2.js"]
