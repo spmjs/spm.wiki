@@ -91,6 +91,7 @@ dist/
 
 ```
 "exclude-merge-a.js": {
+    "main": "main.js",
     "includes": ".",
     "excludes": ["a.js"]
 }
@@ -101,6 +102,7 @@ dist/
 
 ```
 "exclude-merge-b.js": {
+    "main": "main.js",
     "includes": "*",
     "excludes": ["#widget/1.0.0/widget"]
 }
