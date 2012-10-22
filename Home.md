@@ -42,3 +42,6 @@ SPM 是一个基于命令行的前端项目管理工具，目前可以支持 JS 
 
 * [查看所有 issue](https://github.com/seajs/spm/issues)
 * [新建 issue](https://github.com/seajs/spm/issues/new)
+
+### 外部文章
+* [spm-in-eDoctor](http://mrzhang.me/blog/spm-in-eDoctor.html)
