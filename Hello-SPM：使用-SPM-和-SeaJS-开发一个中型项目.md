@@ -190,6 +190,9 @@ define(function(require, exports, module) {
 * jquery（即 $ ）作为 DOM 操作最常使用的模块，总是需要通过 seajs.config 手工配置别名，确保项目内的统一。比如 1.7.2 版本。
 * seajs.use 中的 '$' 为顶级 [模块标识](https://github.com/seajs/seajs/issues/258)，相对于 seajs 的 base 路径, './assets/hello/src/hello.js' 为相对标识，相对于当前页面 url。
 
+现在运行 index-debug.html 就能看到效果了，源码上做任何的改动也能立马体现，打开调试工具，你还能看到打出的 log。
+
+
 ## 打包部署
 
 ### 打包配置
@@ -264,9 +267,7 @@ sea-modules/
 ```
 ## 编写正式页面
 
-终于要到完成我们这个伟大的项目了，离胜利仅有一步之遥。这个时候我们要把测试用的 index-debug.html 转换成线上正式运行的 index.html。
-
-代码如下：
+胜利就在眼前，我们终于要完成这个项目了。现在我们要把测试用的 index-debug.html 转换成线上正式运行的 index.html，代码如下：
 
 ```
 <div style="text-align:center;font-size:48px;color:#999;"> Press the space key !</div>
@@ -287,8 +288,11 @@ sea-modules/
 </script>
 ```
 
+注意 index.html 和 index-debug.html 的一些区别：
 
+* index 引用的是 sea.js。
+* SPM 在对模块进行打包部署后，依赖关系已经处理好了，所以这里我们只用在 seajs.config 中配置 jquery($) 。
 
+## 结束语
 
-
-
+如果你耐心的看到这，那么恭喜你！现在你已经很了解 SeaJS 和 SPM 最常用的功能了。接下来，赶紧去自己的工作中去实践一把吧，有任何建议和反馈欢迎[反馈给我们](https://github.com/seajs/spm/issues)：）
