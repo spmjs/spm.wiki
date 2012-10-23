@@ -24,19 +24,17 @@ SPM 是一个基于命令行的前端项目管理工具，目前可以支持 JS 
 * [[命令行参数]]
 * [[在 Node 中调用]]
 
-### 开发参考
-
-* [[SPM build 中模块解析流程]]
-
-### 版本变更日志
+## 版本变更日志
 
 * 0.8.x - 2012.01.01
 * 0.9.1 - 2012.02.02
 
-### 讨论和报告 Bug
+## 讨论和报告 Bug
 
 * [查看所有 issue](https://github.com/seajs/spm/issues)
 * [新建 issue](https://github.com/seajs/spm/issues/new)
 
-### 外部文章
+## 开发参考
+
+* [[SPM build 中模块解析流程]]
 * [spm-in-eDoctor](http://mrzhang.me/blog/spm-in-eDoctor.html)
