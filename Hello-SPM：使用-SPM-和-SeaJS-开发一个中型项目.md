@@ -295,4 +295,4 @@ sea-modules/
 
 ## 结束语
 
-如果你耐心的看到这，那么恭喜你！现在你已经很了解 SeaJS 和 SPM 最常用的功能了。接下来，赶紧去自己的工作中去实践一把吧，有任何建议和反馈欢迎[反馈给我们](https://github.com/seajs/spm/issues)：）
+如果你耐心的看到这，那么恭喜你！现在你已经很了解 SeaJS 和 SPM 最常用的功能了。接下来，赶紧去自己的工作中去实践一把吧，有任何建议和反馈欢迎[反馈给我们](https://github.com/seajs/spm/issues/new)：）
