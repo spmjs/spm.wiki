@@ -58,7 +58,7 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
 #### 开发时配置
 
 - sources: 配置 [源](link-to-source-introduction)，可以指定多个。依赖的模块将从这些指定的源中进行查找。默认为 http://modules.seajs.org。
-- devDependencies: 开发时的模块依赖。页面当中引用的 seajs 开启 debug 功能时，加载模块前会先读这个模块的 package.json，分析该项，获取依赖。这样每个模块可以管理自己开发时的依赖，不需要使用 seajs.config() 来统一配置。
+- devDependencies: 开发时的模块依赖，仅需配置和 dependencies 不一样的选项。页面当中引用的 seajs 开启 debug 功能时，加载模块前会先读这个模块的 package.json，分析和获取依赖。这样每个模块可以管理自己开发时的依赖，不需要使用 seajs.config() 来统一配置。
 
 #### 打包发布时配置
 
