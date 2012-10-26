@@ -253,7 +253,7 @@ SPM 会在 util/dist/ 目录创建 util.js 和 util-debug.js 两个文件。有�
 进入 util/ ，运行命令：
 
 ```
-spm deploy --local=../sea-modules
+spm deploy --to=../sea-modules
 ```
 这时 sea-modules/ 会新增 util 模块：
 
