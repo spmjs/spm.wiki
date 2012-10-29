@@ -18,15 +18,14 @@ hello-spm/
 		util/
 		sea-modules/
 		package.json
-	index.html
-	index-debug.html			
+	index.html			
 ```
 
 * 考虑到真实的项目通常包含前后端的代码，所有前端代码放在 assets/ 。
 * hello 和 util 是为本项目编写的模块。
 * sea-modules/ 用于存放安装和部署的模块。如果你的项目基本都是基于 SeaJS 和 SPM 的，你可以把这个目录放置在和项目目录平级的路径下，以便各项目公用。
 * package.json 为模块打包部署的总体配置。
-* index-debug.html 为开发时的页面，index.html 为正式发布用的页面。
+* index.html 为项目页面。
 
 ## 安装需要的模块
 
@@ -155,14 +154,13 @@ define(function(require, exports, module) {
 })
 ```
 
-
 ## 编写开发时页面
 
 开发过程中，我们就常常需要编写一些测试用例，或者演示页面。
 
 这种情况下我们希望模块是不需要打包的，并且可以查看日志，以便调试。
 
-本例中，我们并没有为单个模块创建单元测试或者演示页面。简单起见，我们直接为 index.html 创建了一个开发时的版本：index-debug.html，代码如下：
+本例中，我们并没有为单个模块创建单元测试或者演示页面。简单起见，我们在 index.html 页面中编写了一些开发时的代码，代码如下：
 
 ```
 <div style="text-align:center;font-size:48px;color:#999;"> Press the space key !</div>
@@ -190,7 +188,7 @@ define(function(require, exports, module) {
 * jquery（即 $ ）作为 DOM 操作最常使用的模块，总是需要通过 seajs.config 手工配置别名，确保项目内的统一。比如 1.7.2 版本。
 * seajs.use 中的 '$' 为顶级 [模块标识](https://github.com/seajs/seajs/issues/258)，相对于 seajs 的 base 路径, './assets/hello/src/hello.js' 为相对标识，相对于当前页面 url。
 
-现在运行 index-debug.html 就能看到效果了，源码上做任何的改动也能立马体现，打开调试工具，你还能看到打出的 log。
+现在运行 indexg.html 就能看到效果了，源码上做任何的改动也能立马体现，打开调试工具，你还能看到打出的 log。
 
 
 ## 打包部署
@@ -267,7 +265,7 @@ sea-modules/
 ```
 ## 编写正式页面
 
-胜利就在眼前，我们终于要完成这个项目了。现在我们要把测试用的 index-debug.html 转换成线上正式运行的 index.html，代码如下：
+胜利就在眼前，我们终于要完成这个项目了。现在我们要把测试用的 index.html 转换成线上正式运行的 index.html，代码如下：
 
 ```
 <div style="text-align:center;font-size:48px;color:#999;"> Press the space key !</div>
@@ -288,7 +286,7 @@ sea-modules/
 </script>
 ```
 
-注意 index.html 和 index-debug.html 的一些区别：
+注意 index.html 前后的一些区别：
 
 * index 引用的是 sea.js。
 * SPM 在对模块进行打包部署后，依赖关系已经处理好了，所以这里我们只用在 seajs.config 中配置 jquery($) 。
