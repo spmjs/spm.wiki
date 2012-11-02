@@ -69,7 +69,7 @@ seajs.config({
 * 打包项目并部署到 deploy 目录中。
 首先进入到app目录，然后执行下面命令:
 ```
-spm deploy --src=public --output.main=. --global-config=public/config/seajs.config --local=deploy
+spm deploy --src=public --output.main=. --global-config=public/config/seajs.config --to=deploy
 ```
 
 打包后的结果如下
@@ -125,7 +125,7 @@ define("public/main-debug", ["./core/js/config-debug", "./core/js/utils-debug", 
 * src 指定打包的原文件目录
 * output 指定模块输出规则, 目前的含义就是输出 main模块，并合并内部依赖。
 * global-config 配置加载，可以加载一些配置被项目使用，具体的配置内容可以参看其他文档，不过为了方便用户我们也可以加载seajs.config内容，其中主要是会把alias和dependencies进行了映射.
-* local 指定部署的目录，会把打包好的模块，按照id生成到指定的目录中去的。
+* to 指定部署的目录，会把打包好的模块，按照id生成到指定的目录中去的。
 
 其中还有几个参数需要说明下:
 
@@ -136,7 +136,7 @@ define("public/main-debug", ["./core/js/config-debug", "./core/js/utils-debug", 
 * version 目前我们对于所有的模块都约定会有一个版本，用户可以通过`--version=1.0.0`来进行指定，这样会在模块id的中有体现，但是用户也可以选择无版本状态，这样生成模块id就会是`模块名称+模块文件的具体位置`.
 
 * dist 打包后输出的位置. 默认执行目录下面的dist目录，用户可以通过`--dist=dist`进行指定. 需要注意的是打包后的文件是直接被存放到根目录中的，这样的文件是不能直接被seajs进行使用的，如果要使用seajs进行加载还需要把模块部署到和id进行对应的目录中去.
-* source 可以指定本地源，用于读取依赖的模块信息. 这个参数和 deploy 的local有类似之处，在执行命令完成后，都会按照模块的id生成标准的模块内容.
+* source 可以指定本地源，用于读取依赖的模块信息. 这个参数和 deploy 的 to 有类似之处，在执行命令完成后，都会按照模块的id生成标准的模块内容.
 
 
 
