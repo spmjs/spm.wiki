@@ -48,7 +48,7 @@
 ### 源文件
 
 ```
-spm deploy --src=app --local=../../
+spm deploy --src=app --to=../../
 ```
 执行完这个命令后就会把app下面的代码进行简单的处理，部署到assets目录中了。不过由于缺少模块输出配置，所以目前执行的操作仅仅是代码压缩。
 好，下面我们就看下合并输出配置
@@ -68,7 +68,7 @@ spm deploy --src=app --output.bootstrap=.
 * 在js目录中添加 package.json 文件。这样 SPM 在执行的时候就会默认进行加载
 * 也可以通过 --global-config 进行加载.
 ```
-spm deploy --src=app --gobal-config=../config.json --local=../../
+spm deploy --src=app --gobal-config=../config.json --to=../../
 ```
 最终执行完，就会在assets中生成一个app目录，里面的模块就是已经处理好的模块了.
 
@@ -78,6 +78,6 @@ spm deploy --src=app --gobal-config=../config.json --local=../../
 那有人问了，那我们是否也能像默认项目一样对我们的模块也提供版本控制呢？答案是可以的，只要提供相应的参数**version**即可。
 version的添加也是一样，可以通过配置文件和命令行的参数.
 ```
-spm deploy --src=app --global-config=../config.json --local=../../ --version=1.0.0
+spm deploy --src=app --global-config=../config.json --to=../../ --version=1.0.0
 ```
 > 那么现在对应的**bootstrap.js**他的 ID 就为 `app/1.0.0/bootstrap`.  其中版本号也会在生成到 assets 中的目录中有体现.
