@@ -15,7 +15,7 @@
         "to": "dist"
     },
     "deploy": {
-        "deployTo": "public/{{version}}/{{spmConfig.build.flag}}"
+        "to": "public/{{version}}/{{spmConfig.build.flag}}"
     }
 }
   
