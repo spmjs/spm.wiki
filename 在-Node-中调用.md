@@ -58,7 +58,7 @@ build.run(options, function() {
 ## spm install
 用户把源中的模块快捷的安装到本地，支持依赖下载, 具体用法如下:
 ```
-var isntall = require('spm').getAction('install');
+var install = require('spm').getAction('install');
 var options = {
     modules: ['jquery', 'widget'],
     to: '/projects/temp'
