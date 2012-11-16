@@ -220,11 +220,20 @@ define(function(require, exports, module) {
     "output":{"hello.js":"."},
     "dependencies": {
         "$": "$",
-        "util":"0.0.1"
+        "util":"hellospm/util/0.0.1/util"
     }
 }
 
 ```
+
+然后我们还有一个 parent package.json
+```
+{
+    "root": "hellospm",
+    "version": "0.0.1"
+}
+```
+其中由于我们 hello 和 util 模块的 root 和 version 是一样的，我们就可以把他放到 parent 的配置中。
 
 绝大部分和 util 模块的配置一样，只是多了一项 dependencies，需要注意的是：
 
@@ -257,10 +266,11 @@ spm deploy --to=../sea-modules
 
 ```
 sea-modules/
-	util/
+    hellospm/
+	    util/
 		0.0.1/
-			util.js
-			util-debug.js
+		    util.js
+		    util-debug.js
 	...
 ```
 ## 编写正式页面
@@ -276,7 +286,7 @@ sea-modules/
             '$':'gallery/jquery/1.8.3/jquery.js'
         }
     })
-    seajs.use(['$','./assets/sea-modules/hello/0.0.1/hello.js'],function($, Hello){
+    seajs.use(['$','./assets/sea-modules/hellospm/hello/0.0.1/hello.js'],function($, Hello){
          $(document).keypress(function(ev){
             if(ev.which == 32){
                 new Hello()
@@ -293,4 +303,4 @@ sea-modules/
 
 ## 结束语
 
-如果你耐心的看到这，那么恭喜你！现在你已经很了解 SeaJS 和 SPM 最常用的功能了。接下来，赶紧去自己的工作中去实践一把吧，有任何建议和反馈欢迎[反馈给我们](https://github.com/seajs/spm/issues/new)：）
+如果你耐心的看到这，那么恭喜你！现在你已经很了解 SeaJS 和 SPM 最常用的功能了。接下来，赶紧去自己的工作中去实践一把吧，有任何建议和反馈欢迎[反馈给我们](https://github.com/spmjs/spm/issues/new)：）
