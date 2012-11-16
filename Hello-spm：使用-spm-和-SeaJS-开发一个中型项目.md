@@ -35,9 +35,9 @@ hello-spm/
 
 ```
 spm install seajs
-spm install jquery@1.7.2
+spm install gallery.jquery@1.8.3
 ```
-这时你会发现 sea-module/ 中多了 seajs 和 jquery 两个模块。其中 seajs 为最新版本， 而 jquery 则是我们安装时指定的 1.7.2 版本。
+这时你会发现 sea-module/ 中多了 seajs 和 jquery 两个模块。其中 seajs 为最新版本， 而 jquery 则是我们安装时指定的 1.8.3 版本。其中 jquery 目前的 root 是 gallery，所以会增加一个 gallery 目录。
 
 ## 创建模块
 
@@ -164,11 +164,11 @@ define(function(require, exports, module) {
 
 ```
 <div style="text-align:center;font-size:48px;color:#999;"> Press the space key !</div>
-<script src="assets/sea-modules/seajs/1.2.1/sea-debug.js"></script>
+<script src="assets/sea-modules/seajs/1.3.0/sea-debug.js"></script>
 <script>
     seajs.config({
         alias:{
-            '$':'jquery/1.7.2/jquery.js',
+            '$':'gallery/jquery/1.8.3/jquery.js',
             'util':'../../util/src/util.js'
         }
     })
@@ -185,7 +185,7 @@ define(function(require, exports, module) {
 **注意**：
 
 * 引用 sea-debug.js，可以开启 debug 功能。
-* jquery（即 $ ）作为 DOM 操作最常使用的模块，总是需要通过 seajs.config 手工配置别名，确保项目内的统一。比如 1.7.2 版本。
+* jquery（即 $ ）作为 DOM 操作最常使用的模块，总是需要通过 seajs.config 手工配置别名，确保项目内的统一。比如 1.8.3 版本。
 * seajs.use 中的 '$' 为顶级 [模块标识](https://github.com/seajs/seajs/issues/258)，相对于 seajs 的 base 路径, './assets/hello/src/hello.js' 为相对标识，相对于当前页面 url。
 
 现在运行 indexg.html 就能看到效果了，源码上做任何的改动也能立马体现，打开调试工具，你还能看到打出的 log。
@@ -230,7 +230,7 @@ define(function(require, exports, module) {
 
 **jquery 作为一个特殊的模块，打包的时候并不指定具体的依赖，仅写上  "$": "$" 即可。**
 
-回顾一下，就是因为这个原因，我们在刚刚创建的 index-debug.html 中，还需要为 jquery 配置别名： '$':'jquery/1.7.2/jquery.js' 。
+回顾一下，就是因为这个原因，我们在刚刚创建的 index-debug.html 中，还需要为 jquery 配置别名： '$':'gallery/jquery/1.8.3/jquery.js' 。
 
 接下来我们将以 util 模块为例讲解模块的打包部署（hello 模块的打包部署方式完全一样）。
 
@@ -269,11 +269,11 @@ sea-modules/
 
 ```
 <div style="text-align:center;font-size:48px;color:#999;"> Press the space key !</div>
-<script src="assets/sea-modules/seajs/1.2.1/sea.js"></script>
+<script src="assets/sea-modules/seajs/1.3.0/sea.js"></script>
 <script>
     seajs.config({
         alias:{
-            '$':'jquery/1.7.2/jquery.js'
+            '$':'gallery/jquery/1.8.3/jquery.js'
         }
     })
     seajs.use(['$','./assets/sea-modules/hello/0.0.1/hello.js'],function($, Hello){
