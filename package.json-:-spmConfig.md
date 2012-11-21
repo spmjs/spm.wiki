@@ -12,7 +12,8 @@
     "build": {
         "flag": "123",
         "src": "app",
-        "to": "dist"
+        "to": "dist",
+        "extra_resources":  ["src", "examples", "test"]
     },
     "deploy": {
         "to": "public/{{version}}/{{spmConfig.build.flag}}"
