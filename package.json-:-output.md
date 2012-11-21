@@ -84,7 +84,7 @@ dist/
 ### 数组依赖合并
 
 ```
- "array-merge.js": ["a.js", "b.js"]
+ "array-merge.js": ["./a.js", "./b.js"]
 ```
 
 将 a.js 和 b.js 打包成 array-merge.js。
@@ -96,7 +96,7 @@ dist/
 ```
 "a.js": {
     "includes": ".",
-    "excludes": ["b.js"]
+    "excludes": ["./b.js"]
 }
 ```
 
@@ -153,7 +153,7 @@ main 这个配置是我们进行依赖分析的基础模块。
 
 ### css文件输出
 ```
-"a.css": ["b.css", "c.css"],
+"a.css": ["./b.css", "./c.css"],
 "b.css": "default"
 ```
 目前css文件功能比较简单，仅支持简单的合并。
@@ -164,10 +164,10 @@ main 这个配置是我们进行依赖分析的基础模块。
 
 ```
 "output": {
-  "a.js": "default", // ==> ["a.js"]
-  "b.js": "default", // ==> ["b.js"]
-  "c.js": "default", // ==> ["c.js"]
-  "d.js": "default"  // ==> ["d.js"]
+  "a.js": "default", // ==> ["./a.js"]
+  "b.js": "default", // ==> ["./b.js"]
+  "c.js": "default", // ==> ["./c.js"]
+  "d.js": "default"  // ==> ["./d.js"]
 }
 ```
 这样的话比较繁琐，所以我们可以通过下面一种简化的方式:
@@ -192,33 +192,35 @@ https://github.com/isaacs/node-glob
     "root": "",
     "version": "0.0.1",
     "dependencies": {
-      "widget": "1.0.0",
-      "jquery": "1.7.2",
-      "$": "jquery/1.7.2/jquery"
+      "widget": "arale/widget/1.0.2/widget",
+      "jquery": "gallery/jquery/1.7.2/jquery",
+      "$": "gallery/jquery/1.7.2/jquery"
     },
     "output": {
-      "local-merge.js": ".",
-      "all-merge.js": "*",
-      "newarray-merge.js": ["array-merge.js", "a.js", "b.js", "c.js"],
-      "exclude-merge-a.js": {
-        "includes": ".",
-        "excludes": ["a.js"]
-      },
-      "exclude-merge-b.js": {
-        "includes": "*",
-        "excludes": ["#widget/1.0.0/widget"]
-      },
       "new_module.js": {
-         "main": "a.js",
-         "includes": "*",
-         "excludes": ["#widget/1.0.0/widget"]
+        "main": "./allMerge.js",
+        "includes": ["./a.js", "./b.js", ".", "./c.js"]
+      },
+      "new_module2.js": {
+        "main": "./allMerge.js",
+        "includes": ["js/*js", "*"]
+      },
+      "localMerge.js": ".",
+      "allMerge.js": "*",
+      "arrayMerge.js": ["./arrayMerge.js", "./a.js", "./b.js", "./c.js"],
+      "excludeMergeA.js": {
+        "includes": ".",
+        "excludes": ["./a.js"]
+      },
+      "excludeMergeB.js": {
+        "includes": "*",
+        "excludes": ["arale/widget/1.0.2/widget"]
       },
       "*": {
-        "excludes": ["#jquery/1.7.2/jquery", "plugins/p2.js"]
+        "excludes": ["gallery/jquery/1.7.2/jquery", "./plugins/p2.js"]
       },
-      "sites": "sites/**/*.js",
-      "*.js": "default",
-      "**/*.js": "default"
+      "sites1": "sites/**/*.js",
+      "plugins/*.js": "default"
     }
 }
 
