@@ -49,11 +49,11 @@ spm install jquery
 spm install widget // 支持依赖下载.
 ```
 
-### spm info
+### spm search
 查找指定模块信息. 主要显示当前模块的版本信息，和子模块内容.
 ```
-spm info jquery
-spm info widget
+spm info gallery.jquery
+spm info arale.widget
 ```
 
 ### spm transport
