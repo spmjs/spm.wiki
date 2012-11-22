@@ -108,3 +108,35 @@ spm min ab.js --dest=ab-min.js --dist=./
 spm lint src/*.js
 spm lint src/**/*.js
 ```
+
+## 辅助
+### spm sources
+对源的内容重新扫描，并生成相应的索引信息。
+```
+modules/
+    gallery/
+        jquery/
+            1.8.2/
+            1.8.3/
+             info.json
+        underscore/
+             1.4.2/
+             info.json
+         info.json
+    arale/
+        widget/
+            1.0.2/
+            info.json
+        info.json
+    info.json
+
+```
+使用命令:
+> 全部是在 modules 目录下面执行. 如果在内部执行，会产生副作用。所以需要注意.
+
+```
+spm sources  // 会更新全部模块信息。
+spm sources gallery // 只更新 gallery 下面模块信息
+spm sources arale/widget // 更新 arale 下面的 widget 信息
+spm sources gallery/jquery/1.8.2 // 只更新 jquery/1.8.2/ 的模块信息
+```
