@@ -19,13 +19,7 @@ SPM 是一个基于命令行的前端项目管理工具，目前可以支持 JS 
 ## API 文档
 * 配置[[package.json]]
     * [output](https://github.com/spmjs/spm/wiki/package.json-:-output)
-    * [spmConfig](https://github.com/spmjs/spm/wiki/package.json-:-spmConfig)
-    * [[全局配置: ~/.spm/config.json]]
-    * [[Spm build 之自定义目录结构]]
-* [[命令行参数]]
-* [[在 Node 中调用]]
-* [版本变更日志](https://github.com/spmjs/spm/blob/master/HISTORY.md)
-
+  
 ## 讨论和报告 Bug
 
 * [查看所有 issue](https://github.com/spmjs/spm/issues)
