@@ -126,7 +126,7 @@ dist/
 有些时候，我们输出的模块文件并不存在与我们的源文件中，这个时候就需要用到下面这种方式了。
 ```
 "new_module.js": {
-    "main": "a.js",
+    "main": "./a.js",
     "includes": "*",
     "excludes": ["#widget/1.0.0/widget"]
 }
