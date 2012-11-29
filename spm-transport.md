@@ -34,7 +34,7 @@ define(function(require, exports) {
 });
 
 ```
-很简单，目前主要就是通过 // @include 这个语法，把需要的代码加载进来。然后对应的 url 中可以配置变量，变量的内容会从 package.json 中读取。
+很简单，目前主要就是通过 `// @include` 这个语法，把需要的代码加载进来。然后对应的 url 中可以配置变量，变量的内容会从 package.json 中读取。
 
 ## 使用
 ```
