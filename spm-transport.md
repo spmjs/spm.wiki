@@ -1,4 +1,4 @@
-目前 `spm transport` 是通过**编译**的方式，把我们需要 transport 的模块进行转换。目前 transport 项目就是一个标准的模块项目.
+目前 `spm transport` 是通过 **编译** 的方式，把我们需要 transport 的模块进行转换。目前 transport 项目就是一个标准的模块项目.
 ```
 backbone/
     src/
