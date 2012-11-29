@@ -11,7 +11,8 @@ backbone/
 ## 语法
 ### package.json
 按照标准的模块配置来，其中大部分内容可以从原始的项目中copy 过来。需要注意的就是 root 和 output 配置
-```json
+
+```js
 "root": "gallery",
 "output": {
   "backbone.js": "."
