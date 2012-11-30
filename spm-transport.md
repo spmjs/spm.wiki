@@ -45,10 +45,10 @@ spm deploy
 ```
 就是按照标准的模块项目执行就行了。
 
-## TODO
+## 静态资源输出
 资源文件的支持，目前的想法是通过增强**output**来完成
 ```
 "output": {
-  "a.css": "http://path/{{name}}/{{version}}/a.css"
+  "a.swf": "http://path/{{name}}/{{version}}/a.swf"
 }
 ```
