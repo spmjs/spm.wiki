@@ -52,3 +52,12 @@ spm deploy
   "a.swf": "http://path/{{name}}/{{version}}/a.swf"
 }
 ```
+## TODO
+目前可能还有 css 这些标准模块的文件进行支持，比如下面这种形式
+```
+"output": {
+  "a.js": "http://path/{{name}}/{{version}}/a.js"
+  "a.css": "http://path/{{name}}/{{version}}/a.css"
+}
+```
+这个需要修改原来的 js 和 css 模块的合并规则，而且暂时还没有发现有这样的需求。暂时先不处理。
