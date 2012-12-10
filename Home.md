@@ -24,6 +24,7 @@ SPM 是一个基于命令行的前端项目管理工具，目前可以支持 JS 
     * [[Spm build 之自定义目录结构]]
 * [[命令行参数]]
 * [[spm-transport]]
+* [[spm install]]
 * [[在 Node 中调用]]
 * [版本变更日志](https://github.com/spmjs/spm/blob/master/HISTORY.md)
 
