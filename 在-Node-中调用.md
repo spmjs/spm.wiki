@@ -77,7 +77,7 @@ var options = {
 ```
 var install = require('spm').getAction('install');
 var options = {
-    modules: ['jquery', 'widget'],
+    modules: ['gallery.jquery', 'arale.widget'],
     to: '/projects/temp'
 };
 
@@ -88,8 +88,8 @@ install.run(options, function() {
 具体 options 支持下面参数：
 #### modules
 需要install的模块名称, 会从源中查找对应的内容，一般有下面两种形式
-1. jquery
-2. jquery@1.7.2
+1. gallery.jquery
+2. gallery.jquery@1.7.2
 
 #### force
 强制更新
