@@ -19,6 +19,23 @@ build.run(options, function() {
 #### base (必选)
 设置模块打包目录，对于标准模块，一般情况下只需要设置这一个参数就够了。 
 
+#### baseModInfo
+这个是设置模块基本信息，也就是说和 package.json 中对应的信息都可以通过这个配置进来。比如:
+```
+var options = {
+   baseModInfo: {
+       dependencies: {
+           "$": "$",
+           "overlay": "arale/overlay/0.9.12/overlay"
+       },
+       name: 'home',
+       output: {"a.js": "."},
+       root: 'local',
+       version: '1.0.0'
+   }
+};
+
+```
 ### 非标准项目
 下面可以支持自由的目录结构，只要设置对应的参数，即可打包。
 
