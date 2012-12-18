@@ -28,7 +28,7 @@ spm deploy --to=../public
    },
    "local":{
        "host": "local",
-       "path:"../projects/sea-modules"
+       "path": "../projects/sea-modules"
    }
 }
 ```
