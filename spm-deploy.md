@@ -17,7 +17,7 @@ spm deploy --to=../public
        "host": "assets.dev.alipay.net,
        "username": 'admin',
        "password": 'alipaydev',
-       "port": '80'
+       "port": '22'
    },
    "h11":{
        "host": "assets.h11.alipay.net
