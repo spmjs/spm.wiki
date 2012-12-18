@@ -10,7 +10,7 @@ spm deploy --to=../public
 
 ## 服务器部署
 我们目前的服务器部署仅支持 ssh的方式。如果需要使用此方式，需要在 `~/.spm/config.json` 中添加下面配置。下面的配置基本覆盖了所有情况.
-```
+```json
 "deploy": {
    "default":{
        "path": "/home/admin/wwwroot/assets/",
@@ -55,10 +55,10 @@ spm deploy --to=abc
 
 ## 统配部署
 为了简化一些部署配置，我们也支持部分的变量替换. 此功能是通过额外的插件完成的，具体的使用参看 https://github.com/spmjs/plugin-alipay-deploy
-```
+```json
 "deploy": {
     "{{hole}}": {
-        "host": "assets.{{hole}}.alipay.net
+        "host": "assets.{{hole}}.alipay.net"
     }
 }
 ```
@@ -67,9 +67,9 @@ spm deploy --to=abc
 spm deploy --to=p123
 ```
 当 p123 无法匹配到 deploy 中的配置项时，会根据 {{hole}} 配置产生下面配置
-```
+```json
 "p123": {
-    "host": "assets.p123.alipay.net
+    "host": "assets.p123.alipay.net"
 }
 ```
 然后进入正常的部署流程。
