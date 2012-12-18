@@ -14,20 +14,21 @@ spm deploy --to=../public
 "deploy": {
    "default":{
        "path": "/home/admin/wwwroot/assets/",
-       "host": "assets.dev.alipay.net,
-       "username": 'admin',
-       "password": 'alipaydev',
-       "port": '22'
+       "host": "assets.dev.alipay.net",
+       "username": "admin",
+       "password": "alipaydev",
+       "port": "22"
    },
    "h11":{
-       "host": "assets.h11.alipay.net
+       "host": "assets.h11.alipay.net"
    },
    "h22":{
        "path": "/home/admin/wwwroot/assets/static/",
-       "host": "assets.h22.alipay.net
+       "host": "assets.h22.alipay.net"
    },
    "local":{
-       path:"../projects/sea-modules"
+       "host": "local",
+       "path:"../projects/sea-modules"
    }
 }
 ```
