@@ -3,7 +3,7 @@
 
 ## 本地部署
 ```
-spm deploy --to=public
+spm deploy --to=./public
 spm deploy --to=../public
 ```
 执行上面命令就会把模块部署到对应的目录中。
@@ -29,6 +29,10 @@ spm deploy --to=../public
    "local":{
        "host": "local",
        "path": "../projects/sea-modules"
+   },
+   "abc": {
+       "host": "local",
+       "path": "./abc"
    }
 }
 ```
@@ -39,19 +43,18 @@ spm deploy --to=h22
 spm deploy --to=h11, h22
 spm deploy --to=local
 spm deploy --to=abc
+spm deploy --to=def
+spm deploy --to=./def
 ```
 * 第一种: 默认会使用 **default** 的配置
 * 第二种: h22 可以被匹配，所以只会部署 h22 的配置
 * 第三种: 我们可以支持同时部署2台服务器
-* 第四种: 如果本地模块也经常部署的话，我们也可以直接配置进来。也就是上面看到的 local 模块
+* 第四种, 第五种: 如果本地模块也经常部署的话，我们也可以直接配置进来。我们可以就可以简化本地部署的输入。
 
-> 1. local 是关键字，只有 key 为 local 的配置才不会从 default 中进行信息补全，所以如果要配置本地部署，只能用 local
-> 2. 目前只支持一个本地部署模块。
+>  如果模块的 host 的内容为 "local", 则为本地部署模块，本地部署的模块的配置才不会从 default 中进行信息补全。
 
-* 第五种: 由于无法匹配，目前会根据用户不同的配置产生不同的结果.
-
-> 1. 如果用户没有配置 local ，那么会把 to 直接转换成本地部署的地址，也就是标准的本地部署流程。
-> 2. 如果用户配置了 local, 那么说明整体配置信息是全的，所以会产生警告，不会进行部署。
+* 第六种: 由于无法匹配，会提示警告信息.
+* 第七种: 如果 to 的内容是 `. /` 开头，我们就默认为本地部署. 也就是说会部署到当前的 def 目录。
 
 ## 统配部署
 为了简化一些部署配置，我们也支持部分的变量替换. 此功能是通过额外的插件完成的，具体的使用参看 https://github.com/spmjs/plugin-alipay-deploy
@@ -73,5 +76,3 @@ spm deploy --to=p123
 }
 ```
 然后进入正常的部署流程。
-
-> TODO 是不是如果用户`--to=./public` 这种比较明显的本地路径，我们还是直接进入本地部署。
