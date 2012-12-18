@@ -20,7 +20,6 @@ spm deploy --to=../public
        "port": '80'
    },
    "h11":{
-       "server": "aserver",
        "host": "assets.h11.alipay.net
    },
    "h22":{
