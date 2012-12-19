@@ -12,7 +12,7 @@ spm deploy --to=../public
 我们目前的服务器部署仅支持 ssh的方式。如果需要使用此方式，需要在 `~/.spm/config.json` 中添加下面配置。下面的配置基本覆盖了所有情况.
 ```json
 "deploy": {
-   "default":{
+   "default": {
        "path": "/home/admin/wwwroot/assets/",
        "host": "assets.dev.alipay.net",
        "username": "admin",
