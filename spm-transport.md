@@ -60,6 +60,15 @@ spm deploy
   "a.css": "http://path/{{name}}/{{version}}/a.css"
 }
 ```
+
+## 插件过滤
+由于有些模块可能项目转换后不符合我们的模块要求，然后在执行我们某些插件的时候会产生错误，所以可以
+```
+spm upload --skip=dependnecies
+```
+这样就可以跳过这个依赖分析的插件。
+> mocha 这个模块就是因为代码中自己实现了 require 的逻辑，如果使用我们的 dependnecies 对这个模块进行分析，就会产生错误。
+
 ## TODO
 目前可能还有 js 这些标准模块的文件进行支持，比如下面这种形式
 ```
