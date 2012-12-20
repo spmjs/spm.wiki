@@ -13,7 +13,8 @@
         "flag": "123",
         "src": "app",
         "to": "dist",
-        "extra-resources":  ["src", "examples", "test"]
+        "extra-resources":  ["src", "examples", "test"],
+        "skip": "dependencies,min"
     },
     "deploy": {
         "to": "public/{{version}}/{{spmConfig.build.flag}}"
@@ -21,3 +22,7 @@
 }
   
 ```
+
+## 选项含义
+* extra-resources 可以打包额外的资源文件 @1.2.0
+* skip build 的时候，可以跳过某些插件的执行 @1.4.0
