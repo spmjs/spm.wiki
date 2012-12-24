@@ -29,5 +29,7 @@ plugin.run = function(project, callback) {
 
 ## 代码示例
 [spm-alipay-deploy](https://github.com/spmjs/plugin-alipay-deploy)
+
 [spm-online-status](https://github.com/spmjs/plugin-online-status)
+
 [spm-json](https://github.com/spmjs/plugin-json)
