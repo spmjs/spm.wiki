@@ -28,6 +28,7 @@ SPM 是一个基于命令行的前端项目管理工具，目前可以支持 JS 
 * [[spm deploy]]
 * [[spm init]]
 * [[在 Node 中调用]]
+* [[spm--js-模块生命周期解析]]
 * [如何搭建一个源服务]
 (https://github.com/spmjs/spm/wiki/%E5%A6%82%E4%BD%95%E6%90%AD%E5%BB%BA%E4%B8%80%E4%B8%AA%E6%BA%90%E6%9C%8D%E5%8A%A1)
 * [[如何开发一个 spm 插件]]
