@@ -37,7 +37,7 @@ var widget = require('widget/1.0.2/widget');
 **基本也可以归结为一个目的，减少页面请求.**
 
 ### 有那些合并规则？
-可以参看 https://github.com/seajs/spm/wiki/SPM-%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3%E4%B9%8Boutput%E7%AF%87
+可以参看 [[package.json-:-output]]
 
 ### 合并模块的调用
 其实如果我们对合并模块按照使用widget这种方式，其实是没有什么问题的。比如:
