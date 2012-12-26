@@ -35,4 +35,11 @@
 * install 安装到本地缓存
 * zip 是否打成 zip 包
 
+## 上传到源中 (upload)
+* pack 我们会默认打包成 tar 包，然后进行上传
+* upload 会把 tar 包上传到我们配置的源中。
+
+## 部署到指定地方 (deploy)
+具体参看 [[spm deploy]]
+
 > 上面看到的 resources, compile, analyse, preBuild, output, build 就是我们定义生命周期的各个阶段，而每个阶段中我们通过组合一系列插件来完成我们对应的工作。这样的一个好处就是通过这样的划分，我们可以很容易的把对应的任务产分到对应的地方。这样整个处理流程看起来就比较清晰.
