@@ -26,3 +26,4 @@
 ## 选项含义
 * extra-resources 可以打包额外的资源文件 @1.2.0
 * skip build 的时候，可以跳过某些插件的执行 @1.4.0
+* idRule 默认规则为 `{{root}}/{{name}}/{{version}}/{{moduleName}}`
