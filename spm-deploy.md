@@ -17,8 +17,8 @@ spm deploy --to=../public
    "default": {
        "path": "/home/admin/wwwroot/assets/",
        "host": "assets.dev.alipay.net",
-       "username": "admin",
-       "password": "alipaydev",
+       "user": "admin",
+       "pass": "alipaydev",
        "port": "22"
    },
    "h11":{
