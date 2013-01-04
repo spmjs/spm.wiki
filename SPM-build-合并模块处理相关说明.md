@@ -86,9 +86,10 @@ seajs.use(['widget/1.0.2/widget', 'test/1.0.0/subModuleA'], function(widget, a) 
 
 * script 直接把合并的代码script到页面中，然后在其后面就可以随意使用`seajs.use`了
 * 推荐做法
+
 ```
 seajs.use('module', function(){
-  seajs.use(['test/1.0.0/subModuleA', ['widget/1.0.2/widget'], function(subModuleA, Widget) {
+  seajs.use(['test/1.0.0/subModuleA', 'widget/1.0.2/widget'], function(subModuleA, Widget) {
       // 可以访问subModuleA 和 Widget 了.
   });
 });
