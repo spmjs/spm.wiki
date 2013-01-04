@@ -39,3 +39,6 @@ arale_template/
 
 ### 模板部署
 1. `spm upload`
+
+### 参考
+https://github.com/aralejs/template-arale
