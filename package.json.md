@@ -55,7 +55,7 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
 
 - name: 模块名，只能包含小写字母数字和中划线。
 - version: 版本号，由 3 组数字组成 major.minor.bugfix 。时版本号应该加上后缀 -dev，例如 1.1.3-dev。
-- root: 模块的根目录名。如果一个模块 detect，未设置该项时，打包后的 id 为 detect/1.0.0/detect.js， 设置了 root 为 handy 时，那么打包后的模块 id 是： handy/detect/1.0.0/detect.js 。
+- root: 模块的根目录名。 设置了 root 为 handy 时，那么打包后的模块 id 是： handy/detect/1.0.0/detect.js 。
 - description: 模块描述。
 - author: 作者。
 - homepage: 项目主页。
