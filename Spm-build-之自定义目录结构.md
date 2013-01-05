@@ -3,7 +3,7 @@
 
 ## 项目结构
 在打包的过程中，由于会对代码本身的内容有改动(标准化，压缩，合并等)，所以一般情况下会把代码分为两部分源码目录和部署上线的代码.
-下面是一个简单的目录结构: 下面的例子来自社区用户，具体可以参看 https://github.com/seajs/spm/issues/316(此链接貌似已无效>_<)
+下面是一个简单的目录结构: 下面的例子来自社区用户，具体可以参看 https://github.com/seajs/spm/issues/316 (此链接貌似已无效>_<)
 
 ```
  ── assets # common modules and the third-party libaries
