@@ -3,7 +3,7 @@
 
 ## 项目结构
 在打包的过程中，由于会对代码本身的内容有改动(标准化，压缩，合并等)，所以一般情况下会把代码分为两部分源码目录和部署上线的代码.
-下面是一个简单的目录结构: 下面的例子来自社区用户，具体可以参看 https://github.com/seajs/spm/issues/316 (此链接貌似已无效>_<)
+下面是一个简单的目录结构: 下面的例子来自社区用户，具体可以参看 https://github.com/spmjs/spm/issues/316
 
 ```
  ── assets # common modules and the third-party libaries
@@ -60,8 +60,8 @@ spm deploy --src=app --output.bootstrap=.
 ```
 这个命令的含义就是输出bootstrap这个模块，并会合并他内部的依赖模块.
 由于命令行参数有限制，对于有些输出规则不太好通过命令行参数来描述，这样通过配置文件的方式是更好的选择。
-* 命令行 output 规则描述可以参看：https://github.com/seajs/spm/issues/219 
-* 配置   output 规则描述可以参看 [output 配置详解](https://github.com/seajs/spm/wiki/SPM-%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3%E4%B9%8Boutput%E7%AF%87)
+* 命令行 output 规则描述可以参看：https://github.com/spmjs/spm/issues/219 
+* 配置   output 规则描述可以参看 [output 配置详解](https://github.com/spmjs/spm/wiki/SPM-%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3%E4%B9%8Boutput%E7%AF%87)
 
 ### 配置加载
 有两种方式可以指定配置文件的加载:
