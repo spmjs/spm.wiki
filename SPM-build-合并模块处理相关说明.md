@@ -28,7 +28,7 @@ widget/
     "module.js": "*"
 }
 ```
-这样打包出来的module.js里面讲包含他的所有依赖，不过前提是在 module.js 的代码中对 jquery 这些模块有显示的依赖.
+这样打包出来的module.js里面将包含他的所有依赖，不过前提是在 module.js 的代码中对 jquery 这些模块有显示的依赖.
 ```
 var $ = rquire('jquery');
 var widget = require('widget/1.0.2/widget');
