@@ -4,20 +4,20 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
 {
     "name": "ninja",
     "version": "1.0.0",
-    "root": "#",
-    "description": "description of ninja",
+    "license": "MIT", 
     "author": "name <name@email.com>",
     "homepage": "http://example.com/project/ninja",
+    "description": "description of ninja",
+    "bugs": {
+        "email": "your@email.com",
+        "url": "https://github.com/name/ninja/issues"
+    }
+    "root": "#",
     "repository": {
         "type": "git",
         "url": "https://github.com/name/ninja"
     },
     "tests": ["ninja", "ninja-model"],
-    "bugs": {
-        "email": "your@email.com",
-        "url": "https://github.com/name/ninja/issues"
-    }
-    "license": "MIT", 
     
     "sources": ["http://modules.seajs.org"],
     "devDependencies": {
@@ -54,15 +54,16 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
 #### 通用配置
 
 - name: 模块名，只能包含小写字母数字和中划线。
-- version: 版本号，由 3 组数字组成 major.minor.bugfix 。时版本号应该加上后缀 -dev，例如 1.1.3-dev。
+- version: 版本号，由 3 组数字组成 major.minor.bugfix 。尚在开发阶段时版本号应该加上后缀 -dev，例如 1.1.3-dev。需要手工修改，不支持根据规则自动变化。
+- license: 模块使用的授权许可协议版本或者内容。
+- author: 模块的作者。
+- homepage: 模块的项目主页。
+- description: 模块的描述。
+- bugs: bug 问题 的反馈地址信息。javascript对象，可在对象中自定义除email、url等其他地址类型信息，比如电话、QQ等。
+
 - root: 模块的根目录名。 设置了 root 为 handy 时，那么打包后的模块 id 是： handy/detect/1.0.0/detect.js 。
-- description: 模块描述。
-- author: 作者。
-- homepage: 项目主页。
 - repository: 源码仓库。
 - tests: 测试用例。
-- bugs: bug 报告。
-- license: 许可。
 
 #### 开发时配置
 
