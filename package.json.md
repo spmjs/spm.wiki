@@ -12,7 +12,7 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
         "email": "your@email.com",
         "url": "https://github.com/name/ninja/issues"
     }
-    "root": "#",
+    "root": "test",
     "repository": {
         "type": "git",
         "url": "https://github.com/name/ninja"
@@ -21,17 +21,17 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
     
     "sources": ["http://modules.seajs.org"],
     "devDependencies": {
-        "base": "1.1.8",
-        "overlay": "overlay/develop/overlay",
-        "jquery": "1.7.2",
-        "templatable": "widget/1.7.3/templatable"
+        "base": "arale/base/1.1.8/base",
+        "overlay": "arale/overlay/develop/overlay",
+        "jquery": "gallery/jquery/1.7.2/jquery",
+        "templatable": "arale/widget/1.7.3/templatable"
     },
     
     "parent": "../package.json",
     "dependencies": {
-        "overlay": "1.2.1",
-        "jquery": "1.7.2",
-        "templatable": "widget/1.7.2/templatable" 
+        "overlay": "arale/overlay/1.2.1/overlay",
+        "jquery": "gallery/jquery/1.7.2/jquery",
+        "templatable": "arale/widget/1.7.2/templatable" 
     },
     "combine": {
         "all.js": ["a.js", "b.js", "http://***/c.js"]
