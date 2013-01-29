@@ -18,12 +18,12 @@ outputTest/
 ```
 {
     "name": "outputTest",
-    "root": "",
+    "root": "test",
     "version": "0.0.1",
     "dependencies": {
-      "widget": "1.0.0",
-      "jquery": "1.7.2",
-      "$": "jquery/1.7.2/jquery"
+      "widget": "arale/widget1.0.0/widget",
+      "jquery": "gallery/jquery/1.7.2/jquery",
+      "$": "gallery/jquery/1.7.2/jquery"
     },
     "output": {
       ...
@@ -203,7 +203,7 @@ https://github.com/isaacs/node-glob
 ```
 {
     "name": "outputTest",
-    "root": "",
+    "root": "test",
     "version": "0.0.1",
     "dependencies": {
       "widget": "arale/widget/1.0.2/widget",
