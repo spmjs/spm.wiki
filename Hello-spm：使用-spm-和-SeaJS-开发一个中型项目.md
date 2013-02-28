@@ -188,7 +188,7 @@ define(function(require, exports, module) {
 * jquery（即 $ ）作为 DOM 操作最常使用的模块，总是需要通过 seajs.config 手工配置别名，确保项目内的统一。比如 1.8.3 版本。
 * seajs.use 中的 '$' 为顶级 [模块标识](https://github.com/seajs/seajs/issues/258)，相对于 seajs 的 base 路径, './assets/hello/src/hello.js' 为相对标识，相对于当前页面 url。
 
-现在运行 index.html 就能看到效果了，源码上做任何的改动也能立马体现，打开调试工具，你还能看到打出的 log。
+现在运行 indexg.html 就能看到效果了，源码上做任何的改动也能立马体现，打开调试工具，你还能看到打出的 log。
 
 
 ## 打包部署

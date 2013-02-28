@@ -19,7 +19,7 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
     },
     "tests": ["ninja", "ninja-model"],
     
-    "sources": ["http://modules.seajs.org"],
+    "sources": ["http://modules.spmjs.org"],
     "devDependencies": {
         "base": "arale/base/1.1.8/base",
         "overlay": "arale/overlay/develop/overlay",
@@ -75,9 +75,9 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
 - plugins: 用户自定义生命周期，加载插件 [查看详情](https://github.com/spmjs/spm/issues/528)
 - parent: 父级配置文件，对于多个模块公共部分我们可以抽象一个公用的配置。
 - dependencies: 模块依赖, 打包过程中据此进行依赖替换。可参考 [seajs.config](link-to-seajs-doc) 中的 alias 配置。
-- output: 模块输出规则。如不指定，则自动打包和模块同名的 js 及其模块内依赖。点此 [查看详情](https://github.com/seajs/spm/wiki/package.json-:-output) 。
+- output: 模块输出规则。如不指定，则自动打包和模块同名的 js 及其模块内依赖。点此 [查看详情](https://github.com/spmjs/spm/wiki/package.json-:-output) 。
 - combine: 模块预合并配置。[查看详情](https://github.com/spmjs/spm/issues/537).
-- spmConfig: 命令行参数配置。点此 [查看详情](https://github.com/seajs/spm/wiki/package.json-:-spmConfig)。
+- spmConfig: 命令行参数配置。点此 [查看详情](https://github.com/spmjs/spm/wiki/package.json-:-spmConfig)。
 
 **注意** ：如果你的 repository 里有多个模块你应该指定一个 path：
     
