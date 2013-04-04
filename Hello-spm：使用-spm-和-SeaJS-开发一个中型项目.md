@@ -3,7 +3,7 @@
 我们提供了在线演示：http://fool2fish.github.com/hello-spm 。
 毫不犹豫的猛击空格键，就会有有趣的事情发生了。
 
-你可以检出源码：https://github.com/fool2fish/hello-spm 。
+你可以检出源码：https://github.com/spmjs/hello-spm 。
 
 在正式开始之前，我还是要啰嗦一句，所有的范例代码都是基于 SeaJS 的， 请确保你已经知道该怎么使用 SeaJS 了。 
 
