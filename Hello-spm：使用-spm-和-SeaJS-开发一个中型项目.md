@@ -89,7 +89,15 @@ define(function(require, exports) {
 * 随机显示到页面上。
 * 一段时间后自动消失。
 
-这个模块复杂到需要拆分成多个子模块来进行开发 (好吧，我承认这纯粹是教程需要)。使用 **spm init** 初始化后，在 src/ 中除了默认创建的 hello.js，还需要手工创建一个 handle-text.js 文件。
+这个模块复杂到需要拆分成多个子模块来进行开发 (好吧，我承认这纯粹是教程需要)。
+
+命令行工具路径切换至 hello/ ，运行：
+
+```
+spm init
+```
+
+使用 **spm init** 初始化后，在 src/ 中除了默认创建的 hello.js，还需要手工创建一个 handle-text.js 文件。
 
 hello.js 完成大部分的主体功能，而 handle-text.js 专门负责处理传入字符串的随机字符大小。
 
