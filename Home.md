@@ -2,6 +2,8 @@
 
 SPM 是一个基于命令行的前端项目管理工具，目前可以支持 JS 和 CSS 的项目。 
 
+SPM 2.0 已经发布，文档请查看 [http://docs.spmjs.org](http://docs.spmjs.org) 。
+
 点此查看 [[安装]]。
 
 ## 使用教程
