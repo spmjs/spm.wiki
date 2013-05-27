@@ -11,7 +11,7 @@ package.json 位于模块的根目录下，提供模块的信息以及 spm 的�
     "bugs": {
         "email": "your@email.com",
         "url": "https://github.com/name/ninja/issues"
-    }
+    },
     "root": "test",
     "repository": {
         "type": "git",
