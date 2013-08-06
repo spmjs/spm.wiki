@@ -1,3 +1,5 @@
+> 注意：以下是 spm 1.x 版本的文档，已不再维护更新。[SPM 2.0](https://github.com/spmjs/spm2/) 已经发布，功能和调用方式发生了很大变化，文档请查看 [http://docs.spmjs.org](http://docs.spmjs.org) 。以下文档仅使用于 1.x.x 版本。
+
 现在我们要正儿八经开始开发一个叫 hello-spm 的项目了，别笑，虽然只是个为了让你更好的了解 SPM 而杜撰出来的项目，但也五脏俱全。
 
 我们提供了在线演示：http://fool2fish.github.com/hello-spm 。
