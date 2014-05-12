@@ -1,4 +1,3 @@
-
 ## DEMO
 
 以 [anima-widget](https://github.com/animajs/widget/tree/commonjs) 为例。
@@ -83,4 +82,5 @@ $ spm publish
 
 * [spm@3x package.json 详解](http://spmjs.io/documentation/package.json)
 * [spm@3x difference From spm@2.x](http://spmjs.io/documentation/difference-from-2.x)
+* [spm@3x 官网](http://spmjs.io/)
 * [spm@3.0 和 spmjs.org 的未来](https://github.com/spmjs/spm/issues/718)
