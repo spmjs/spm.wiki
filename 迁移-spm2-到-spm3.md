@@ -56,6 +56,28 @@ $ npm install spm@ninja -g
     + var base = require('anima-base');
     ```
 
+### 修改 tests 目录里的用例文件
+
+1. 去 define 封装
+
+    ```diff
+    - define(function(require, module, exports) {
+      ...
+    - });
+    ```
+
+2. 修改
+
+3. 添加 expect 依赖到 devDependencies 中。
+
+    ```
+      "spm": {
+    +     "expect": "0.3.1"
+      }
+    ```
+
+4. 运行 spm test 确保用例测试通过。
+
 ### 登陆 spm 并发布
 
 ```bash
