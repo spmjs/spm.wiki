@@ -66,11 +66,11 @@ $ npm install spm@ninja -g
     - });
     ```
 
-2. 修改
+2. 修改 require 的绝对地址为相对地址。
 
 3. 添加 expect 依赖到 devDependencies 中。
 
-    ```
+    ```diff
       "spm": {
     +     "expect": "0.3.1"
       }
