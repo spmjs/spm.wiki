@@ -17,22 +17,22 @@ $ npm install spm@ninja -g
 
 1. 合并 family 到 name，例如：
 
-    ```
-    ## 修改前
+    ```javascript
+    // 修改前
     "name": "widget",
     "family": "anima"
     
-    ## 修改后
+    // 修改后
     "name": "anima-widget"
     ```
     
 2. 修改 spm.output 为 spm.main，注意 spm.main 需为字符串
 
-    ```
-    修改前
+    ```javascript
+    // 修改前
     "output": ["src/widget.js"]
     
-    修改后
+    // 修改后
     "main": "src/widget"
     ```
     
@@ -40,11 +40,11 @@ $ npm install spm@ninja -g
     
 3. 修改 spm.alias 为 spm.dependencies，注意 dependencies 的格式为 `"{{name}}": "{{version}}"`
 
-    ```
-    修改前
+    ```javascript
+    // 修改前
     "alias": { "base": "anima/base/1.1.0/base" }
     
-    修改后
+    // 修改后
     "dependencies": { "anima-base": "1.1.0" }
     ```
 
@@ -52,7 +52,7 @@ $ npm install spm@ninja -g
 
 1. 去 define 封装
 
-    ```
+    ```diff
     - define(function(require, module, exports) {
       ...
     - });
@@ -60,11 +60,11 @@ $ npm install spm@ninja -g
 
 2. 如果有依赖其他 package，注意下依赖的 package 是否有修改 **name**，比如：
 
-    ```
-    修改前
+    ```javascript
+    // 修改前
     var base = require('base');
     
-    修改后
+    // 修改后
     var base = require('anima-base');
     ```
 
