@@ -51,7 +51,7 @@ $ npm install spm@ninja -g
 
 2. 如果有依赖其他 package，注意下依赖的 package 是否有修改 **name**，比如：
 
-    ```javascript
+    ```diff
     - var base = require('base');
     + var base = require('anima-base');
     ```
