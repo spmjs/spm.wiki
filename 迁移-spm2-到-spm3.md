@@ -25,24 +25,18 @@ $ npm install spm@ninja -g
     
 2. 修改 spm.output 为 spm.main，注意 spm.main 需为字符串
 
-    ```javascript
-    // 修改前
-    "output": ["src/widget.js"]
-    
-    // 修改后
-    "main": "src/widget"
+    ```diff
+    - "output": ["src/widget.js"]
+    + "main": "src/widget"
     ```
     
     这里更推荐的做法是在根目录建立 `index.js`，package.json 里设 `"main": "index.js"`，然后 index.js 里 `module.exports = require("./src/widget");`
     
 3. 修改 spm.alias 为 spm.dependencies，注意 dependencies 的格式为 `"{{name}}": "{{version}}"`
 
-    ```javascript
-    // 修改前
-    "alias": { "base": "anima/base/1.1.0/base" }
-    
-    // 修改后
-    "dependencies": { "anima-base": "1.1.0" }
+    ```diff
+    - "alias": { "base": "anima/base/1.1.0/base" }
+    + "dependencies": { "anima-base": "1.1.0" }
     ```
 
 ### 修改源文件，通常只要做两点修改
@@ -58,11 +52,8 @@ $ npm install spm@ninja -g
 2. 如果有依赖其他 package，注意下依赖的 package 是否有修改 **name**，比如：
 
     ```javascript
-    // 修改前
-    var base = require('base');
-    
-    // 修改后
-    var base = require('anima-base');
+    - var base = require('base');
+    + var base = require('anima-base');
     ```
 
 ### 登陆 spm 并发布
