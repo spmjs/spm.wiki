@@ -5,7 +5,7 @@
 * [commit diff](https://github.com/animajs/widget/commit/024defa162c5cac80d440e6c8bfbea9de8ce375d?w=1)
 * 视频: youku 转码中
 
-## 步骤详解
+## 迁移步骤
 
 ### 安装 spm3
 
