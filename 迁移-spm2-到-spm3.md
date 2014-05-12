@@ -17,13 +17,10 @@ $ npm install spm@ninja -g
 
 1. 合并 family 到 name，例如：
 
-    ```javascript
-    // 修改前
-    "name": "widget",
-    "family": "anima"
-    
-    // 修改后
-    "name": "anima-widget"
+    ```diff
+    - "name": "widget",
+    - "family": "anima"
+    + "name": "anima-widget"
     ```
     
 2. 修改 spm.output 为 spm.main，注意 spm.main 需为字符串
