@@ -73,7 +73,7 @@ $ npm install spm@ninja -g
     ```diff
       "spm": {
         "devDependencies": {
-    +     "expect": "0.3.1"
+    +     "expect.js": "0.3.1"
         }
       }
     ```
