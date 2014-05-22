@@ -6,7 +6,6 @@
 
 ```bash
 git clone https://github.com/spmjs/spm ~/.spm3
-
 cd ~/.spm3
 cnpm install
 ln -sf `pwd`/bin/spm /usr/local/bin/spm3
