@@ -14,13 +14,17 @@ $ npm install spm@ninja -g
 
 ### 修改 package.json
 
-1. 合并 family 到 name，例如：（这是 Arale 等模块的迁移逻辑，形式统一且避免冲突。如果没有被占用，你当然可以直接使用原来的 name）
+1. 合并 family 到 name，例如：
 
     ```diff
     - "name": "widget",
     - "family": "anima"
     + "name": "anima-widget"
     ```
+
+spm@3.x 中不再有 family，和 npm 一样我们使用唯一的 name 占坑的方式组织模块。
+
+以上是 Arale 等模块的迁移逻辑，形式统一且避免冲突。如果没有被占用，你当然可以直接使用原来的 name 。
     
 2. 修改 spm.output 为 spm.main，注意 spm.main 需为字符串
 
