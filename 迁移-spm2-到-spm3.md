@@ -79,6 +79,8 @@ $ npm install spm@ninja -g
 
 4. 运行 spm test 确保用例测试通过。
 
+5. 运行 spm doc watch 并打开 http://127.0.0.1:8000 ，确保文档和演示都能正确显示。
+
 ### 登陆 spm 并发布
 
 ```bash
