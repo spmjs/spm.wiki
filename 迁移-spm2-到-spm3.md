@@ -14,7 +14,7 @@ $ npm install spm@ninja -g
 
 ### 修改 package.json
 
-1. 合并 family 到 name，例如：
+1. 合并 family 到 name，例如：（这是 Arale 等模块的迁移逻辑，形式统一且避免冲突。如果没有被占用，你当然可以直接使用原来的 name）
 
     ```diff
     - "name": "widget",
