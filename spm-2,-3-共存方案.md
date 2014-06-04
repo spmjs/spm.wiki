@@ -12,3 +12,21 @@ ln -sf `pwd`/bin/spm /usr/local/bin/spm3
 ```
 
 至此，`spm -V` 应该是 2，`spm3 -V` 应该是 3 。
+
+## 安装插件
+
+```bash
+npm install spm-deploy
+npm install spm-status
+```
+
+以上两个插件同时兼容 spm2 和 spm3 的模块。
+
+- 在 spm2 模块中使用。
+  ```
+  spm deploy
+  ```
+- 在 spm2 或 spm3 模块中使用。
+  ```
+  spm-deploy
+  ```
