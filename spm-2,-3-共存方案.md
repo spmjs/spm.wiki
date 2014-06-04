@@ -13,7 +13,23 @@ ln -sf `pwd`/bin/spm /usr/local/bin/spm3
 
 至此，`spm -V` 应该是 2，`spm3 -V` 应该是 3 。
 
-## 安装插件
+## 插件使用
+
+原有的其他插件和子命令可以保持原来的用法。比如 init：
+
+- 在 spm2 模块中使用。
+  
+   ```
+   $ spm init
+   ```
+
+- 在 spm3 模块中使用。
+  
+   ```
+   $ spm3 init
+   ```
+
+## 另外两个兼容的插件
 
 ```bash
 npm install spm-deploy
@@ -34,16 +50,3 @@ npm install spm-status
    $ spm-deploy
    ```
 
-原有的其他插件和子命令可以保持原来的用法。比如 init
-
-- 在 spm2 模块中使用。
-  
-   ```
-   $ spm init
-   ```
-
-- 在 spm3 模块中使用。
-  
-   ```
-   $ spm3 init
-   ```
