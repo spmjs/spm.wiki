@@ -92,6 +92,12 @@ $ npm install spm@ninja -g
 
 5. 运行 spm doc watch 并打开 http://127.0.0.1:8000 ，确保文档和演示都能正确显示。
 
+### 删除和忽略部分目录
+
+1. 删除 dist 目录，构建后的文件不再存在源码中
+
+2. 增加 .spmignore 文件，参考[这个](https://github.com/spmjs/spm/blob/master/lib/init-template/root/.spmignore)。
+
 ### 登陆 spm 并发布
 
 ```bash
