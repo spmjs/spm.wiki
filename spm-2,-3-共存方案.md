@@ -23,10 +23,13 @@ npm install spm-status
 以上两个插件同时兼容 spm2 和 spm3 的模块。
 
 - 在 spm2 模块中使用。
-  ```
-  spm deploy
-  ```
+  
+   ```
+   $ spm deploy
+   ```
+
 - 在 spm2 或 spm3 模块中使用。
-  ```
-  spm-deploy
-  ```
+  
+   ```
+   $ spm-deploy
+   ```
