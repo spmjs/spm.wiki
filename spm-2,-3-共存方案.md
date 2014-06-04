@@ -33,3 +33,17 @@ npm install spm-status
    ```
    $ spm-deploy
    ```
+
+原有的其他插件和子命令可以保持原来的用法。比如 init
+
+- 在 spm2 模块中使用。
+  
+   ```
+   $ spm init
+   ```
+
+- 在 spm3 模块中使用。
+  
+   ```
+   $ spm3 init
+   ```
