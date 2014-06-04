@@ -67,7 +67,7 @@ $ npm install spm@ninja -g
     + var base = require('anima-base');
     ```
 
-3. 运行 spm doc watch 并打开 http://127.0.0.1:8000/ ，确保文档和演示都能正确显示。
+3. spm install 安装依赖，然后运行 spm doc watch 并打开 http://127.0.0.1:8000/ ，确保文档和演示都能正确显示。
 
 ### 修改 tests 目录里的用例文件
 
