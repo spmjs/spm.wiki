@@ -42,9 +42,16 @@ $ npm install spm@ninja -g
     + "dependencies": { "anima-base": "1.1.0" }
     ```
 
+4. 如果原来有使用 jQuery，修正原来 require('$') 的写法为 require('jquery')，并在依赖中指明 jquery 版本号，建议为 1.7.2 。
+
+    ```diff
+     "dependencies": { 
+    +  "jquery": "1.7.2"
+     }
+    ```
 ### 修改源文件，通常只要做两点修改
 
-1. 去 define 封装
+1. 去 define 封装，采用 CommonJS 的书写规范。
 
     ```diff
     - define(function(require, module, exports) {
