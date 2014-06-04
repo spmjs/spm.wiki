@@ -49,6 +49,7 @@ $ npm install spm@ninja -g
     +  "jquery": "1.7.2"
      }
     ```
+
 ### 修改源文件，通常只要做两点修改
 
 1. 去 define 封装，采用 CommonJS 的书写规范。
@@ -65,6 +66,8 @@ $ npm install spm@ninja -g
     - var base = require('base');
     + var base = require('anima-base');
     ```
+
+3. 运行 spm doc watch 并打开 http://127.0.0.1:8000/ ，确保文档和演示都能正确显示。
 
 ### 修改 tests 目录里的用例文件
 
@@ -90,7 +93,7 @@ $ npm install spm@ninja -g
 
 4. 运行 spm test 确保用例测试通过。
 
-5. 运行 spm doc watch 并打开 http://127.0.0.1:8000 ，确保文档和演示都能正确显示。
+5. 运行 spm doc watch 并打开 http://127.0.0.1:8000/tests/runner.html ，确保用例跑过。
 
 ### 删除和忽略部分目录
 
