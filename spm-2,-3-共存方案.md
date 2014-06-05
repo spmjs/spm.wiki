@@ -29,24 +29,10 @@ ln -sf `pwd`/bin/spm /usr/local/bin/spm3
    $ spm3 init
    ```
 
-## 另外两个兼容的插件
+## 另外两个兼容的插件 status 和 deploy
 
-```bash
-npm install spm-deploy
-npm install spm-status
-```
+结论是 spm-status 不再升级，去掉。
 
-以上两个插件同时兼容 spm2 和 spm3 的模块。
+spm-deploy 的 1.x 版本只对 spm3 项目进行兼容，需要安装旧版 spm deploy 的就运行 `npm install spm-deploy@0.x -g`。不再提供共存方案。
 
-- 在 spm2 模块中使用。
-  
-   ```
-   $ spm deploy
-   ```
-
-- 在 spm2 或 spm3 模块中使用。
-  
-   ```
-   $ spm-deploy
-   ```
-
+后续内部用户对 dist 文件部署的需求，推荐使用浩初的 alipay-static 来进行。
