@@ -13,7 +13,7 @@ ln -sf `pwd`/bin/spm /usr/local/bin/spm3
 
 至此，`spm -V` 应该是 2，`spm3 -V` 应该是 3 。
 
-## 安装脚本 II 『推荐』
+## 安装脚本 II
 
 上面的方案是在不影响 spm2 的情况下，安装 spm3，因此 `spm -V` == 2.x，而 `spm3 -V` == 3.x
 
@@ -30,6 +30,8 @@ ln -sf /usr/local/bin/spm /usr/local/bin/spm3
 ```
 
 然后你可以修改使用 spm2 的仓库的 Makefile 了。
+
+**注意：这个方案暂时可能不适合安装和使用 apm 的同学。**
 
 ### Windows环境
 
