@@ -13,6 +13,24 @@ ln -sf `pwd`/bin/spm /usr/local/bin/spm3
 
 至此，`spm -V` 应该是 2，`spm3 -V` 应该是 3 。
 
+## 安装脚本 II 『推荐』
+
+上面的方案是在不影响 spm2 的情况下，安装 spm3，因此 `spm -V` == 2.x，而 `spm3 -V` == 3.x
+
+但是 @hotoo 我个人推荐到过来，默认的 `spm -V` == 3.x，而 `spm2 -V` == 2.x，更多的，`spm3 -V` == 3.x
+
+```bash
+git clone -b 2.x --depth 1 https://github.com/spmjs/spm ~/.spm2
+cd ~/.spm2
+npm install
+ln -sf `pwd`/bin/spm /usr/local/bin/spm2
+
+npm install spm -g
+ln -sf /usr/local/bin/spm /usr/local/bin/spm3
+```
+
+然后你可以修改使用 spm2 的仓库的 Makefile 了。
+
 ### Windows环境
 
 Windows下通过clone安装需要自己编写下cmd脚本，把spm3加到PATH环境变量中（假设也是clone到当前用户根目录的.spm3目录，在.spm3/bin目录下将spm更名为spm3，新建spm3.cmd文件，输入以下内容）
