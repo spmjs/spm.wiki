@@ -17,7 +17,7 @@ ln -sf `pwd`/bin/spm /usr/local/bin/spm3
 
 上面的方案是在不影响 spm2 的情况下，安装 spm3，因此 `spm -V` == 2.x，而 `spm3 -V` == 3.x
 
-但是 @hotoo 我个人推荐到过来，默认的 `spm -V` == 3.x，而 `spm2 -V` == 2.x，更多的，`spm3 -V` == 3.x
+但是对于多数情况下使用 spm3 的用户， @hotoo 我个人推荐倒过来，默认的 `spm -V` == 3.x，而 `spm2 -V` == 2.x，更多的，`spm3 -V` == 3.x
 
 ```bash
 git clone -b 2.x --depth 1 https://github.com/spmjs/spm ~/.spm2
