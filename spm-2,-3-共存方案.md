@@ -13,6 +13,22 @@ ln -sf `pwd`/bin/spm /usr/local/bin/spm3
 
 至此，`spm -V` 应该是 2，`spm3 -V` 应该是 3 。
 
+## Windows环境
+
+Windows下通过clone安装需要自己编写下cmd脚本，把spm3加到PATH环境变量中（假设也是clone到当前用户根目录的.spm3目录，在.spm3/bin目录下将spm更名为spm3，新建spm3.cmd文件，输入以下内容）
+
+```bash
+@echo off
+set NODE_PATH=C:%HOMEPATH%\.spm3\node_modules
+@echo on
+
+@IF EXIST "%~dp0\node.exe" (
+  "%~dp0\node.exe"  "%~dp0\spm3" %*
+) ELSE (
+  node  "%~dp0\spm3" %*
+)
+```
+
 ## 插件使用
 
 原有的其他插件和子命令可以保持原来的用法。比如 init：
