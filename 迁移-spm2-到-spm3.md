@@ -50,8 +50,6 @@ $ npm install spm@ninja -g
      }
     ```
 
-修改完成后，运行 `spm install` 将依赖安装到本地。
-
 ### 修改源文件，通常只要做两点修改
 
 1. 去 define 封装，采用 CommonJS 的书写规范。
