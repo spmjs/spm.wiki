@@ -17,6 +17,7 @@ spmjs.io 对模块代码的要求是必须为 CommonJS 规范。对于很多业�
 3. 简单的闭包写法。
    比如 [essage](https://github.com/sofish/essage/blob/41eecf04e43d7f52f0af2714e29417d2b1dd5d56/src/essage.js) 这样，把接口暴露到全局变量下进行使用的方式。这样就需要有一些改动，把暴露全局变量改为 `module.exports = new Essage();` 这样。 
    通常来说，用 UMD 的方式来解决不同使用环境下的接口暴露问题会比较友好，因为这样改动可以兼容原来的使用方式。
+   
    ```js
    // CommonJS
    if (typeof exports !== 'undefined') {
@@ -47,6 +48,7 @@ spmjs.io 对模块代码的要求是必须为 CommonJS 规范。对于很多业�
 
 1. spm.main
    入口文件，从根目录开始写起。对于 echo 来说：
+   
    ```json
    "spm": {
      "main": "src/echo.js"
@@ -55,6 +57,7 @@ spmjs.io 对模块代码的要求是必须为 CommonJS 规范。对于很多业�
 
 2. spm.dependencies
    如果模块有依赖，需要添加相关的信息，在 spm 中要求写死模块的版本号，你可以到 spmjs.io 查询相关的依赖模块的版本信息。
+   
    ```json
    "spm": {
      "dependencies": {
@@ -67,6 +70,7 @@ spmjs.io 对模块代码的要求是必须为 CommonJS 规范。对于很多业�
 
 3. spm.output
    如果有必须的样式图片文件，可以用 output 属性进行指定。
+   
    ```json
    "spm": {
      "output": ["style.css"]
