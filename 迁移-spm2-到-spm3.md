@@ -9,7 +9,7 @@
 ### 安装 spm3
 
 ```bash
-$ npm install spm@ninja -g
+$ npm install spm -g
 ```
 
 ### 修改 package.json
