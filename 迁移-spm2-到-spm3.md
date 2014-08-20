@@ -99,7 +99,7 @@ $ npm install spm@ninja -g
 
 1. 删除 dist 目录，构建后的文件不再存在源码中
 
-2. 增加 .spmignore 文件，参考[这个](https://github.com/spmjs/spm/blob/master/lib/init-template/root/.spmignore)。
+2. 增加 .spmignore 文件，参考[这个](https://github.com/spmjs/spm/blob/a778d60b0b14ed83734900041ddab08e472cb5b1/lib/template/.spmignore)。
 
 ### 登陆 spm 并发布
 
