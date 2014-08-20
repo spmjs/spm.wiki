@@ -1,4 +1,4 @@
-现在你发现有一个优秀的前端模块在 spmjs.io 上找不到，你需要把它发布上来。
+现在你发现有一个优秀的前端模块在 [spmjs.io](http://spmjs.io) 上找不到，需要把它发布上来。
 
 下面以 [echo](https://github.com/toddmotto/echo) 为例简要介绍如何迁移业界模块到 spmjs.io 上。
 
