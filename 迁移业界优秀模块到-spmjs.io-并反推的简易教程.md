@@ -123,6 +123,11 @@ $ spm publish
 
 Echo 的示例：https://github.com/toddmotto/echo/pull/63
 
+> 如果作者比较好说话，也可以酌情添加 `spm badge` 和 `spm install xxx` 的安装提示信息。
+> ```
+> [![spm package](http://spmjs.io/badge/zen)](http://spmjs.io/package/zen)
+> ```
+
 ---
 
 大功告成。如果你的 Pull Request 成功了，这个模块的后续维护就变得非常简单。只需要 clone 下官方仓库，并切换到对应的 tag 上，运行 `spm publish` 即可！
