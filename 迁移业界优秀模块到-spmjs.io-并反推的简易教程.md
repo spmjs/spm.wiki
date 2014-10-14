@@ -133,3 +133,6 @@ Echo 的示例：https://github.com/toddmotto/echo/pull/63
 ---
 
 大功告成。如果你的 Pull Request 成功了，这个模块的后续维护就变得非常简单。只需要 clone 下官方仓库，并切换到对应的 tag 上，运行 `spm publish` 即可！
+
+> 问：不需要 spm doc publish 吗？
+> 答：业界的模块大多有自建的文档，不需要按照 spm doc 的文档格式来发布。
