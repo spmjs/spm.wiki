@@ -4,7 +4,7 @@ CommonJS 和 CMD 写法上最大的区别就是 `define(function(require, export
 
 ### 1. spm doc
 
-使用 [spm doc watch](http://spmjs.io/documentation/develop-a-package#code-and-debug) 在模块开发中进行调试，适合于标准 spm 模块的调试开发。这是 spm 官方文档中默认推荐的模块调试方案。
+使用 [spm doc watch](http://spmjs.io/documentation/develop-a-package#code-and-debug) 在模块开发中进行调试，适合于标准 spm 模块的调试开发。这个方式相对比较成熟，也是官方文档中默认推荐的模块调试方案。
 
 ### 2. spm-server
 
