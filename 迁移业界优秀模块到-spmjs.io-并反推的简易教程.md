@@ -69,7 +69,7 @@ spmjs.io 对模块代码的要求是必须为 CommonJS 规范。对于很多业�
 
 2. spm.dependencies
 
-   如果模块有依赖，需要添加相关的信息，在 spm 中要求写死模块的版本号，你可以到 spmjs.io 查询相关的依赖模块的版本信息。
+   如果模块有依赖，需要添加相关的信息，你可以到 spmjs.io 查询相关的依赖模块的版本信息，或在命令行中运行 `spm info xxx` 进行确认。
    
    ```json
    "spm": {
@@ -84,7 +84,7 @@ spmjs.io 对模块代码的要求是必须为 CommonJS 规范。对于很多业�
 
 3. spm.output
 
-   如果有必须的样式图片文件，可以用 output 属性进行指定。
+   如果有必须的样式/图片文件，可以用 output 属性进行指定。
    
    ```json
    "spm": {
@@ -96,7 +96,7 @@ spmjs.io 对模块代码的要求是必须为 CommonJS 规范。对于很多业�
 
    name 和 version 是必须的，name 必须和 spmjs.io 已有的模块名不同，version 则必须常用 `x.y.z` 这样的格式。
 
-   其他信息如 `homepage`、`repository`、`keywords`、`description` 对于模块的信息完整度很重要，如果原来没有的话，可以进行补充。
+   其他信息如 `homepage`、`repository`、`keywords`、`description` 对于模块的信息完整度很重要，建议保持原仓库提供的信息。如果原来没有的话，可以酌情补充。
 
 ## 四、添加必要的 ignore 文件
 
