@@ -10,4 +10,5 @@
 - spm@3.x：
   * 源码：https://github.com/spmjs/spm/tree/master
   * 文档：http://spmjs.io/documentation/
+  * 中文：http://sorrycc.gitbooks.io/spm-handbook/content/
   * 源服务：http://spmjs.io
