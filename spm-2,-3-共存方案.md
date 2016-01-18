@@ -10,7 +10,6 @@ cd ~/.spm3
 cnpm install
 ln -sf `pwd`/bin/spm /usr/local/bin/spm3
 ```
-[这取出来的不一定是 stable 版本吧？]
 
 至此，`spm -V` 应该是 2，`spm3 -V` 应该是 3 。
 
